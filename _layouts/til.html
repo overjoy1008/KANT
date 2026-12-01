@@ -5,29 +5,87 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }} · KANT</title>
   <style>
-    :root { color-scheme: light; --ink: #202931; --line: #dce4ea; --accent: #125982; }
+    :root {
+      color-scheme: light;
+      --ink: #292b28;
+      --muted: #646960;
+      --line: #dddcd4;
+      --link: #2c604d;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; background: #f5f8fa; color: var(--ink); font: 17px/1.75 system-ui, sans-serif; }
-    header, article { width: min(100% - 32px, 780px); margin-inline: auto; }
-    header { display: flex; justify-content: space-between; gap: 18px; padding: 20px 0; }
-    header a { text-decoration: none; font-weight: 650; }
-    article { background: white; border: 1px solid var(--line); border-radius: 16px;
-              padding: clamp(18px, 5vw, 46px); margin-bottom: 38px; overflow-wrap: anywhere; }
-    h1, h2, h3 { line-height: 1.32; letter-spacing: -.035em; }
-    h1 { margin-top: 0; font-size: clamp(1.7rem, 5vw, 2.55rem); }
-    h2 { margin-top: 2rem; border-top: 1px solid var(--line); padding-top: 1rem; }
-    a { color: var(--accent); text-underline-offset: .16em; }
-    pre { overflow: auto; padding: 14px; border-radius: 8px; background: #edf3f6; }
-    code { font: .9em ui-monospace, monospace; }
-    img, video { display: block; max-width: 100%; height: auto; border-radius: 8px; }
-    video { width: min(100%, 497px); background: #1c2632; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font: 16px/1.85 "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+    }
+    .site-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1.25rem;
+      width: min(calc(100% - 48px), 1060px);
+      margin-inline: auto;
+      padding-block: 1.25rem;
+      border-bottom: 1px solid var(--line);
+      font-size: .88rem;
+    }
+    .site-nav a { color: var(--muted); text-decoration: none; }
+    .site-nav .brand { color: var(--ink); font-weight: 700; letter-spacing: -.025em; }
+    .site-nav a:hover { text-decoration: underline; }
+    article {
+      width: min(calc(100% - 48px), 700px);
+      margin: clamp(2.8rem, 7vw, 5.2rem) auto 5rem;
+      overflow-wrap: anywhere;
+    }
+    .post-meta {
+      margin: 0 0 .65rem;
+      color: var(--muted);
+      font: .82rem/1.5 ui-monospace, monospace;
+      letter-spacing: .015em;
+    }
+    h1, h2, h3 { word-break: keep-all; line-height: 1.4; letter-spacing: -.035em; }
+    h1 {
+      margin: 0 0 2.75rem;
+      font-family: "Noto Serif CJK KR", "Noto Serif KR", "Nanum Myeongjo", Georgia, serif;
+      font-size: clamp(1.9rem, 4.6vw, 2.85rem);
+      font-weight: 700;
+      text-wrap: balance;
+    }
+    h2 { margin: 2.8rem 0 .95rem; padding-top: .9rem; border-top: 1px solid var(--line); font-size: 1.35rem; }
+    h3 { margin: 1.8rem 0 .6rem; font-size: 1.08rem; }
+    p, ul { margin: 0 0 1rem; }
+    ul { padding-left: 1.3rem; }
+    li + li { margin-top: .68rem; }
+    li::marker { color: #6c7d70; }
+    strong { font-weight: 650; }
+    a { color: var(--link); text-underline-offset: .22em; }
+    code { font: .88em ui-monospace, monospace; }
+    :not(pre) > code { padding: .13em .28em; background: #f2f3ef; border-radius: 3px; }
+    pre {
+      overflow: auto; padding: 14px 16px; margin: 1.2rem 0 1.5rem;
+      border-left: 2px solid #a0afa3; background: #f4f5f1; line-height: 1.55;
+    }
+    img, video { display: block; max-width: 100%; height: auto; margin: 1.35rem 0; }
+    video { width: min(100%, 497px); background: #292b28; }
+    @media (max-width: 460px) {
+      .site-nav, article { width: calc(100% - 36px); }
+      h1 { margin-bottom: 2rem; }
+    }
   </style>
 </head>
 <body>
-  <header>
-    <a href="{{ '/' | relative_url }}">KANT 수업 기록</a>
-    <a href="https://github.com/overjoy1008/KANT">GitHub 저장소</a>
-  </header>
-  <main><article>{{ content }}</article></main>
+  <nav class="site-nav" aria-label="사이트">
+    <a class="brand" href="{{ '/' | relative_url }}">KANT 수업 기록</a>
+    <a href="https://github.com/overjoy1008/KANT">GitHub</a>
+  </nav>
+  <main>
+    <article>
+      {% if page.lesson_date %}
+      <p class="post-meta"><time datetime="{{ page.lesson_date | escape }}">{{ page.lesson_date | escape }}</time> · {{ page.lesson | escape }}</p>
+      {% endif %}
+      {{ content }}
+    </article>
+  </main>
 </body>
 </html>
