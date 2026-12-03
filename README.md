@@ -15,3 +15,4 @@
 - [2026-11-30 · 1차 수업 — 로보틱스 AI와 ROS 2 첫 설정](Day01/day1_til_2026-11-30.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day01/til.html)
 - [2026-12-01 · 2차 수업 — ROS 2 실시간성과 두 거북이 제어](Day02/day2_til-2026-12-01.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day02/til.html)
 - [2026-12-02 · 3차 수업 — 리눅스 명령어 실습 Q1~Q10과 ROS 2](Day03/day3_til-2026-12-02.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day03/til.html)
+- [2026-12-03 · 4차 수업 — PID로 추적한 turtlesim 캔버스 버그](Day04/day4_til-2026-12-03.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day04/til.html)
