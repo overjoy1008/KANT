@@ -10,3 +10,4 @@ title: 수업 기록
 - [Day03 · 리눅스 명령어 실습 Q1~Q10과 ROS 2](Day03/til.html)
 - [Day04 · PID로 추적한 turtlesim 캔버스 버그](Day04/til.html)
 - [Day05 · GitHub 협업과 실내외 서비스 로봇](Day05/til.html)
+- [Day06 · Git 충돌 해결과 turtlesim 주행, Python 자료구조](Day06/til.html)
