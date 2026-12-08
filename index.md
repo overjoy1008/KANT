@@ -11,3 +11,4 @@ title: 수업 기록
 - [Day04 · PID로 추적한 turtlesim 캔버스 버그](Day04/til.html)
 - [Day05 · GitHub 협업과 실내외 서비스 로봇](Day05/til.html)
 - [Day06 · Git 충돌 해결과 turtlesim 주행, Python 자료구조](Day06/til.html)
+- [Day07 · 직접 만든 센서 모듈로 로봇 상태 관리하기](Day07/til.html)
