@@ -19,3 +19,4 @@
 - [2026-12-04 · 5차 수업 — GitHub 협업과 실내외 서비스 로봇](Day05/day5_til-2026-12-04.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day05/til.html)
 - [2026-12-07 · 6차 수업 — Git 충돌 해결과 turtlesim 주행, Python 자료구조](Day06/day6_til-2026-12-07.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day06/til.html)
 - [2026-12-08 · 7차 수업 — 직접 만든 센서 모듈로 로봇 상태 관리하기](Day07/day7_til-2026-12-08.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day07/til.html)
+- [2026-12-10 · 10차 수업 — NumPy로 LiDAR 측정값에서 전방 위험 구간 찾기](Day10/day10_til-2026-12-10.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day10/til.html)

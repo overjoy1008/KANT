@@ -12,3 +12,4 @@ title: 수업 기록
 - [Day05 · GitHub 협업과 실내외 서비스 로봇](Day05/til.html)
 - [Day06 · Git 충돌 해결과 turtlesim 주행, Python 자료구조](Day06/til.html)
 - [Day07 · 직접 만든 센서 모듈로 로봇 상태 관리하기](Day07/til.html)
+- [Day10 · NumPy로 LiDAR 측정값에서 전방 위험 구간 찾기](Day10/til.html)
