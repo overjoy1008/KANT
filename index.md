@@ -13,3 +13,4 @@ title: 수업 기록
 - [Day06 · Git 충돌 해결과 turtlesim 주행, Python 자료구조](Day06/til.html)
 - [Day07 · 직접 만든 센서 모듈로 로봇 상태 관리하기](Day07/til.html)
 - [Day10 · NumPy로 LiDAR 측정값에서 전방 위험 구간 찾기](Day10/til.html)
+- [Day11 · TurtleBot3 Waffle Pi 조립부터 ROS 2 실물 조종까지](Day11/til.html)
