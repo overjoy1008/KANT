@@ -1,0 +1,55 @@
+verified {"host": "tb3-52", "ip": "10.2.160.71", "user": "tb3-52"}
+APPENDIX PAGE 38: original usb_to_dxl passthrough firmware
+opencr_ld_shell ver 1.0.0
+opencr_ld_main 
+[  ] file name   	: /home/tb3-52/tb3_manip_setup_logs/usb_to_dxl_original.opencr 
+[  ] file size   	: 112 KB
+[  ] fw_name     	: usb_to_dxl 
+[  ] fw_ver      	: course_original 
+[OK] Open port   	: /dev/ttyACM0
+[  ]
+[  ] Board Name  	: OpenCR R1.0
+[  ] Board Ver   	: 0x17020800
+[  ] Board Rev   	: 0x00000000
+[OK] flash_erase 	: 0.95s
+[OK] flash_write 	: 1.21s 
+[OK] CRC Check   	: AEF24C AEF24C , 0.003000 sec
+[OK] Download 
+[OK] jump_to_fw 
+
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+
+APPENDIX PAGE 39: original dxl_return_delay.py read
+ID  1 바퀴 왼쪽: 모델 1030, Return Delay Time 250
+ID  2 바퀴 오른쪽: 모델 1030, Return Delay Time 250
+ID 11 팔 1: 모델 1020, Return Delay Time 250
+ID 12 팔 2: 모델 1020, Return Delay Time 250
+ID 13 팔 3: 모델 1020, Return Delay Time 250
+ID 14 팔 4: 모델 1020, Return Delay Time 250
+ID 15 그리퍼: 모델 1020, Return Delay Time 250
+7/7개 응답
+
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+
+APPENDIX PAGE 39: original dxl_return_delay.py --write
+ID  1 바퀴 왼쪽: 모델 1030, Return Delay Time 250 -> 0 (바꿈)
+ID  2 바퀴 오른쪽: 모델 1030, Return Delay Time 250 -> 0 (바꿈)
+ID 11 팔 1: 모델 1020, Return Delay Time 250 -> 0 (바꿈)
+ID 12 팔 2: 모델 1020, Return Delay Time 250 -> 0 (바꿈)
+ID 13 팔 3: 모델 1020, Return Delay Time 250 -> 0 (바꿈)
+ID 14 팔 4: 모델 1020, Return Delay Time 250 -> 0 (바꿈)
+ID 15 그리퍼: 모델 1020, Return Delay Time 250 -> 0 (바꿈)
+7/7개 응답
+
+READBACK
+ID  1 바퀴 왼쪽: 모델 1030, Return Delay Time 0
+ID  2 바퀴 오른쪽: 모델 1030, Return Delay Time 0
+ID 11 팔 1: 모델 1020, Return Delay Time 0
+ID 12 팔 2: 모델 1020, Return Delay Time 0
+ID 13 팔 3: 모델 1020, Return Delay Time 0
+ID 14 팔 4: 모델 1020, Return Delay Time 0
+ID 15 그리퍼: 모델 1020, Return Delay Time 0
+7/7개 응답
+
+PASS 7/7 original motor detection and all return delays 0

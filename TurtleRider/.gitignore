@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+sessions/
+config.json
+.ssh-password
+controls.json
+*.pyc

@@ -1,0 +1,7 @@
+{
+  "tb3-52": {
+    "lidar_x_m": -0.005,
+    "reference": "base_link: wheel axle midpoint, +X toward camera",
+    "measurement": "User reported the LiDAR center is 0 to 10 mm behind the axle; use the midpoint provisionally. Keep existing Y/Z and orientation."
+  }
+}

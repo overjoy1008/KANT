@@ -1,0 +1,247 @@
+Controllers/initial states
+
+
+부록 52쪽 · 로봇
+$ timeout 25s ros2 control list_controllers
+diff_drive_controller   diff_drive_controller/DiffDriveController              active
+arm_controller          joint_trajectory_controller/JointTrajectoryController  active
+gripper_controller      position_controllers/GripperActionController           active
+imu_broadcaster         imu_sensor_broadcaster/IMUSensorBroadcaster            active
+joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+[INFO] [1797238721.489396493] [_ros2cli_1394]: waiting for service /controller_manager/list_controllers to become available...
+
+부록 53쪽 · 로봇
+$ timeout 15s ros2 topic echo /joint_states --once
+A message was lost!!!
+	total count change:1
+	total count: 1---
+header:
+  stamp:
+    sec: 1797238729
+    nanosec: 280962681
+  frame_id: base_link
+name:
+- gripper_left_joint
+- gripper_right_joint
+- joint1
+- joint2
+- joint3
+- joint4
+- wheel_left_joint
+- wheel_right_joint
+position:
+- -0.0
+- -0.0
+- -0.0015339807878856412
+- -1.0492428589137786
+- 1.0707185899441776
+- 0.006135923151542565
+- 4.71238898038469
+- 1.6306215775224366
+velocity:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+effort:
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+---
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+
+부록 57쪽 · 노트북
+$ timeout 25s ros2 control list_controllers
+diff_drive_controller   diff_drive_controller/DiffDriveController              active
+arm_controller          joint_trajectory_controller/JointTrajectoryController  active
+gripper_controller      position_controllers/GripperActionController           active
+imu_broadcaster         imu_sensor_broadcaster/IMUSensorBroadcaster            active
+joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active
+
+CONTROLLERS_AND_INITIAL_STATE_OK
+
+
+Arm neutral action
+
+Waiting for an action server to become available...
+Sending goal:
+     trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names:
+  - joint1
+  - joint2
+  - joint3
+  - joint4
+  points:
+  - positions:
+    - 0.0
+    - -1.0
+    - 0.7
+    - 0.3
+    velocities: []
+    accelerations: []
+    effort: []
+    time_from_start:
+      sec: 3
+      nanosec: 0
+multi_dof_trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names: []
+  points: []
+path_tolerance: []
+component_path_tolerance: []
+goal_tolerance: []
+component_goal_tolerance: []
+goal_time_tolerance:
+  sec: 0
+  nanosec: 0
+
+Goal accepted with ID: 4fe245997ffd42b68548aab10a9e781b
+
+Result:
+    error_code: 0
+error_string: Goal successfully reached!
+
+Goal finished with status: SUCCEEDED
+
+
+Gripper original actions
+
+
+부록 61쪽 · 노트북 · 열기
+$ ros2 action send_goal /gripper_controller/gripper_cmd control_msgs/action/GripperCommand "{command: {position: 0.015, max_effort: 1.0}}"
+Waiting for an action server to become available...
+Sending goal:
+     command:
+  position: 0.015
+  max_effort: 1.0
+
+Goal accepted with ID: 80d085fcc8a04909a718ee2b9daf8b9b
+
+Result:
+    position: 0.0053842725654786
+effort: 1.0
+stalled: false
+reached_goal: true
+
+Goal finished with status: SUCCEEDED
+
+
+부록 61쪽 · 노트북 · 닫기
+$ ros2 action send_goal /gripper_controller/gripper_cmd control_msgs/action/GripperCommand "{command: {position: -0.01, max_effort: 1.0}}"
+Waiting for an action server to become available...
+Sending goal:
+     command:
+  position: -0.01
+  max_effort: 1.0
+
+Goal accepted with ID: a6ea421354394b9d8b7bdec995d85e39
+
+Result:
+    position: -0.0003221359654559846
+effort: 1.0
+stalled: false
+reached_goal: true
+
+Goal finished with status: SUCCEEDED
+
+
+부록 61쪽 · 노트북 · 기준 간격으로 복귀
+$ ros2 action send_goal /gripper_controller/gripper_cmd control_msgs/action/GripperCommand "{command: {position: 0.0, max_effort: 1.0}}"
+Waiting for an action server to become available...
+Sending goal:
+     command:
+  position: 0.0
+  max_effort: 1.0
+
+Goal accepted with ID: 90546ef0f85e4fdca411c88351b39a82
+
+Result:
+    position: -0.00996320521731724
+effort: 1.0
+stalled: false
+reached_goal: true
+
+Goal finished with status: SUCCEEDED
+
+ORIGINAL_GRIPPER_TEST_OK
+
+
+Settled joint feedback
+
+A message was lost!!!
+	total count change:1
+	total count: 1---
+header:
+  stamp:
+    sec: 1797239108
+    nanosec: 140712226
+  frame_id: base_link
+name:
+- gripper_left_joint
+- gripper_right_joint
+- joint1
+- joint2
+- joint3
+- joint4
+- wheel_left_joint
+- wheel_right_joint
+position:
+- -0.0
+- -0.0
+- -0.0015339807878856412
+- -0.9970875121256667
+- 0.7271068934577939
+- 0.3021942152134713
+- 4.71238898038469
+- 1.6306215775224366
+velocity:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+effort:
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+- .nan
+---
+
+
+Shutdown and calibration
+
+LiDAR 원점 보정: base_link 기준 X=-0.005 m. 기존 Y/Z·회전은 유지.
+{"lidar_x_m": -0.005, "reference": "base_link: wheel axle midpoint, +X toward camera", "measurement": "User reported the LiDAR center is 0 to 10 mm behind the axle; use the midpoint provisionally. Keep existing Y/Z and orientation."}
+종료 후 제어 프로세스: 없음
+LiDAR 보정 파일 저장 완료. 로봇 Ubuntu 안전 종료: sudo poweroff
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+
+POWEROFF_REQUEST_EXIT 0

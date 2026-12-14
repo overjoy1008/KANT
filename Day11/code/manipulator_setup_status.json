@@ -1,0 +1,80 @@
+{
+  "robot": "tb3-52",
+  "ip": "10.2.160.71",
+  "appendix": "Day10/부록_TB3_매니퓰레이션_조립후_세팅_Jazzy.pdf",
+  "ros_domain_id": 52,
+  "phase": "arm_remount_deferred_by_user",
+  "completed": [
+    "SSH identity verified",
+    "OpenCR /dev/ttyACM0 and LiDAR /dev/tb3_lidar detected",
+    "robot bashrc and radio receipt backed up",
+    "original course sources copied",
+    "notebook page56 environment prepared",
+    "page38 original usb_to_dxl uploaded (payload unchanged, CRC verified)",
+    "page39 seven motors detected: IDs 1,2 models1030; IDs11-15 models1020",
+    "page39 Return Delay Time: all 250 -> 0, reread all 0",
+    "page56 notebook packages installed",
+    "page33 original rest installer finished: two manipulation packages built, environment and USB rules set",
+    "page44 official turtlebot3_manipulation V230127R1 flashed, CRC DA11C4, uploader exit 0",
+    "page46 Ubuntu reboot completed, OpenCR and LiDAR reappeared",
+    "page49 five controllers configured and activated; one startup status-packet warning only",
+    "page52 and page57 five controllers active from robot and laptop",
+    "page53 initial gripper near zero; all eight joint state entries read",
+    "page60 neutral pose action SUCCEEDED/error0; joint sensors read back near target",
+    "page61 open/close/neutral gripper actions all SUCCEEDED/reached_goal true",
+    "user requested arm front correction; original joint1 limit ±162 degrees; no 180-degree goal sent",
+    "LiDAR X=-0.005m provisional calibration written to both robot descriptions and TurtleRider",
+    "13 geometry/manual-profile tests passed",
+    "bringup shut down after user supported arm; controller process absent; Ubuntu poweroff exit0"
+  ],
+  "pending": [
+    "arm whole-module remount by 180 degrees toward camera was deferred by user; no out-of-range rotation command sent",
+    "after user powers robot on: verify live LiDAR TF X=-0.005m",
+    "after correcting mounting direction: page60 original forward pose and return test"
+  ],
+  "physical_clearance_confirmed": true,
+  "turtlerider_integration": false,
+  "page33_rest_exit": 0,
+  "page33_built_packages": [
+    "turtlebot3_manipulation_description",
+    "turtlebot3_manipulation_bringup"
+  ],
+  "firmware": {
+    "name": "turtlebot3_manipulation",
+    "version": "V230127R1",
+    "crc": "DA11C4",
+    "exit": 0
+  },
+  "reboot_command": "sudo reboot; SSH disconnected during reboot",
+  "reboot_verified": true,
+  "devices_after_reboot": [
+    "/dev/ttyACM0",
+    "/dev/tb3_lidar -> ttyUSB0"
+  ],
+  "controllers_active_verified": 5,
+  "gripper_original_actions_succeeded": true,
+  "arm_neutral_action_succeeded": true,
+  "arm_clockwise_180_sent": false,
+  "arm_joint1_original_limit_degrees": [
+    -162,
+    162
+  ],
+  "lidar_calibration": {
+    "x": -0.005,
+    "y": 0,
+    "z": 0.122,
+    "provisional": true,
+    "active_after_next_bringup": true
+  },
+  "robot_ubuntu_poweroff_requested": true,
+  "arm_neutral_measured_rad": {
+    "joint1": -0.00153398,
+    "joint2": -0.99708751,
+    "joint3": 0.72710689,
+    "joint4": 0.30219422,
+    "gripper_left_joint": 0.0
+  },
+  "turtlerider_changes": "LiDAR calibration and TF-based clearance only; no arm controls",
+  "robot_poweroff_command_exit": 0,
+  "physical_remount_deferred": true
+}

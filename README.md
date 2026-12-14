@@ -2,6 +2,10 @@
 
 오늘 배운 내용을 내 말로 정리하고, 나중에 다시 찾아보기 위한 기록입니다.
 
+[터틀봇 SSH 접속](Day10/ROBOT_SSH.md) · [바퀴 키보드 시험](Day10/ROBOT_CONTROL.md) · [카메라 보기](Day10/ROBOT_CAMERA.md) · [LiDAR 보기](Day10/ROBOT_LIDAR.md) · [지도 작성·저장](Day10/ROBOT_MAPPING.md) · [지도→자율주행](Day10/ROBOT_NAVIGATION.md)
+
+[TurtleRider 실행 방법](TurtleRider/README.md)
+
 ## 기록하는 방법
 
 1. [TIL 템플릿](TEMPLATE.md)을 복사해 해당 수업 폴더에 날짜가 포함된 파일명으로 저장합니다.
@@ -21,3 +25,4 @@
 - [2026-12-08 · 7차 수업 — 직접 만든 센서 모듈로 로봇 상태 관리하기](Day07/day7_til-2026-12-08.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day07/til.html)
 - [2026-12-10 · 9차 수업 — NumPy로 LiDAR 측정값에서 전방 위험 구간 찾기](Day09/day9_til-2026-12-10.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day09/til.html)
 - [2026-12-11 · 10차 수업 — TurtleBot3 Waffle Pi 조립부터 ROS 2 실물 조종까지](Day10/day10_til-2026-12-11.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day10/til.html)
+- [2026-12-14 · 11차 수업 — TurtleBot3 왕복 자율주행에서 TurtleRider와 로봇팔 세팅까지](Day11/day11_til-2026-12-14.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day11/til.html)

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "turtlerider-demo-ui.jpg",
+    "bytes": 74859,
+    "dimensions": [
+      1600,
+      900
+    ],
+    "format": "JPEG",
+    "source": "TurtleRider demo capture (no hardware connection)",
+    "kind": "demo-ui",
+    "quality": 80
+  },
+  {
+    "file": "turtlerider-camera-latency-before.jpg",
+    "bytes": 32012,
+    "dimensions": [
+      1440,
+      813
+    ],
+    "format": "JPEG",
+    "source": "user-provided TurtleRider screenshot",
+    "kind": "before-fix-screenshot",
+    "quality": 80
+  },
+  {
+    "file": "tb3-manipulator-mounted.jpg",
+    "bytes": 119884,
+    "dimensions": [
+      1000,
+      1000
+    ],
+    "format": "JPEG",
+    "source": "user-provided 1000040171.jpg",
+    "kind": "hardware-photo",
+    "quality": 80
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "file": "tb3-manual-control.mp4",
+    "bytes": 4376168,
+    "codec": "h264",
+    "dimensions": [
+      720,
+      720
+    ],
+    "fps": 20.0,
+    "frames": 937,
+    "decoded_seconds": 46.85,
+    "metadata_seconds": 46.85,
+    "source": "Google Drive / KANT",
+    "original_file": "20261214_095502.mp4",
+    "original_duration_seconds": 46.827822222222224,
+    "original_bytes": 103089783,
+    "audio_in_compressed_copy": false,
+    "note": "Full visual duration preserved with 20fps normalization; Drive originals unchanged."
+  },
+  {
+    "file": "tb3-autonomous-return.mp4",
+    "bytes": 4465293,
+    "codec": "h264",
+    "dimensions": [
+      720,
+      720
+    ],
+    "fps": 20.0,
+    "frames": 952,
+    "decoded_seconds": 47.6,
+    "metadata_seconds": 47.6,
+    "source": "Google Drive / KANT",
+    "original_file": "20261214_112801.mp4",
+    "original_duration_seconds": 47.594,
+    "original_bytes": 103240803,
+    "audio_in_compressed_copy": false,
+    "note": "Full visual duration preserved with 20fps normalization; Drive originals unchanged."
+  }
+]
