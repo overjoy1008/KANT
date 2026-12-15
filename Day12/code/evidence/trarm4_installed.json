@@ -1,0 +1,20 @@
+{
+  "host": "tb3-52",
+  "sha256": "108f64767da7bfd0bceec0dcf04513d7da623ff139b8a44131230a4e6722db5c",
+  "protocol": 878326090,
+  "verified": true,
+  "approved_restart": true,
+  "support_confirmed": true,
+  "readback": {
+    "protocol": 878326090,
+    "ready": 1,
+    "state": 2,
+    "torque": 0,
+    "voltage": 12.15,
+    "millis": 8847
+  },
+  "version": "TRARM4",
+  "normal_stop": "hold; never automatic torque OFF",
+  "ramp_ms": 4000,
+  "lease_timeout_ms": 1200
+}

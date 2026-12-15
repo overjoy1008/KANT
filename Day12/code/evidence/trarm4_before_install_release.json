@@ -1,0 +1,77 @@
+{
+  "seconds": 4.193,
+  "before_torque": 1,
+  "torque": 0,
+  "before": [
+    2144,
+    678,
+    3031,
+    2456,
+    2048
+  ],
+  "after": [
+    2144,
+    678,
+    3031,
+    2456,
+    2048
+  ],
+  "max_shift_degrees": 0.0879,
+  "samples": [
+    {
+      "seconds": 0.018,
+      "progress": 0,
+      "state": 0
+    },
+    {
+      "seconds": 0.439,
+      "progress": 10,
+      "state": 1
+    },
+    {
+      "seconds": 0.859,
+      "progress": 21,
+      "state": 1
+    },
+    {
+      "seconds": 1.218,
+      "progress": 30,
+      "state": 1
+    },
+    {
+      "seconds": 1.639,
+      "progress": 40,
+      "state": 1
+    },
+    {
+      "seconds": 2.058,
+      "progress": 51,
+      "state": 1
+    },
+    {
+      "seconds": 2.418,
+      "progress": 60,
+      "state": 1
+    },
+    {
+      "seconds": 2.838,
+      "progress": 70,
+      "state": 1
+    },
+    {
+      "seconds": 3.259,
+      "progress": 81,
+      "state": 1
+    },
+    {
+      "seconds": 3.62,
+      "progress": 90,
+      "state": 1
+    },
+    {
+      "seconds": 4.043,
+      "progress": 100,
+      "state": 2
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "robot": "tb3-52",
+  "firmware": "TRARM4",
+  "on_ramp_seconds_observed": 4.103,
+  "off_ramp_seconds_observed": 4.106,
+  "neutral_pose_reached": true,
+  "link_loss_holds_torque": true,
+  "link_loss_max_joint_shift_degrees": 0.0879,
+  "max_measured_linear_mps": 0.0,
+  "max_measured_angular_rps": 0.0,
+  "final_torque": 0,
+  "final_phase": "off",
+  "final_joints": {
+    "gripper_left_joint": -0.0,
+    "gripper_right_joint": -0.0,
+    "joint1": 0.14726215563702155,
+    "joint2": -2.1015536794033283,
+    "joint3": 1.5079031144915853,
+    "joint4": 0.624330180669456,
+    "wheel_left_joint": 4.312019994746537,
+    "wheel_right_joint": 4.1417481272912315
+  },
+  "approved_board_restarts": 1,
+  "additional_board_restarts": 0
+}

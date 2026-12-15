@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-15",
+  "lesson": "Day12",
+  "scope": "local only",
+  "maintained_source": "../../TurtleRider",
+  "excluded": [
+    ".ssh-password",
+    "config.json",
+    "controls.json",
+    "sessions",
+    "__pycache__"
+  ],
+  "files": [
+    {
+      "path": "Day10/ROBOT_CAMERA.md",
+      "bytes": 2072,
+      "sha256": "5288bbfcf90b9fabba3fb02facb51e3d560dfce1251a1fcc42a25e893be705a5"
+    },
+    {
+      "path": "Day10/ROBOT_CONTROL.md",
+      "bytes": 2659,
+      "sha256": "550327ec76f629cdf67f236552a904939565104fe9db1c38a3be37ec5a449a74"
+    },
+    {
+      "path": "Day10/ROBOT_LIDAR.md",
+      "bytes": 2099,
+      "sha256": "668e67890b995c91973d49a969a6539ad5361b2d1b77dc77defa3ee0c14fb1e2"
+    },
+    {
+      "path": "Day10/ROBOT_MAPPING.md",
+      "bytes": 2924,
+      "sha256": "cf9f9dbb2672939d53260be60f3246b2282b97de01caaa9f317de5d110a2f77d"
+    },
+    {
+      "path": "Day10/ROBOT_NAVIGATION.md",
+      "bytes": 5995,
+      "sha256": "ccef95adae484e1c26a43f5ffb2d0bc18a8de87274ef745b4427ecfca7b4b430"
+    },
+    {
+      "path": "Day10/ROBOT_SHUTDOWN.md",
+      "bytes": 4222,
+      "sha256": "2ec542af89a22541517d3eda70797b53cc75ace0657ea41bf1a7a98607336c30"
+    },
+    {
+      "path": "Day10/ROBOT_SSH.md",
+      "bytes": 4193,
+      "sha256": "582c407a1a2afafaa5ecad96dd6e7bb3afa2e7c6e491cd2851899fb9f7765211"
+    },
+    {
+      "path": "Day10/ROBOT_TF_TROUBLESHOOTING.md",
+      "bytes": 2672,
+      "sha256": "6875f8530a1786602c4bffc2e3b63b0da173eb5f6c9d71f7d06b62d87ecdbcb6"
+    },
+    {
+      "path": "Day10/assets/camera-rqt-v-sign.png",
+      "bytes": 417026,
+      "sha256": "0e6f83075adbd32e9aa03a14d1eb5ab5df383b3a6821b5d277f7c21bcac25779"
+    },
+    {
+      "path": "Day10/assets/lidar-scan.png",
+      "bytes": 82461,
+      "sha256": "91d27e96c7bd4154e7806c1ee2c961a4e7e4e0e541889d69fe9118c75d7bd3c6"
+    },
+    {
+      "path": "Day10/assets/tb3-assembly.jpg",
+      "bytes": 314744,
+      "sha256": "2d45a860df5596af0ddd1893e48df1f25438850da4958b60452e9cfe7a88df68"
+    },
+    {
+      "path": "Day10/assets/tb3-microsd-inserted.jpg",
+      "bytes": 122968,
+      "sha256": "a2dda0e605360368d1a27b28a3262de139cfea7c13e4d6e0aaa328a0ca93b665"
+    },
+    {
+      "path": "Day10/assets/tb3-microsd-slot.jpg",
+      "bytes": 143258,
+      "sha256": "b96e20bf4148f594b3954c9d5625524a3ed4c28d0c71f74051c2414a9d5784b5"
+    },
+    {
+      "path": "Day10/assets/tb3-opencr-power-switch.jpg",
+      "bytes": 147107,
+      "sha256": "4b3d5008e5b8458de73d8f3df9a6d8f9de5b524a50d5ce5365dfd9d29d99e12b"
+    },
+    {
+      "path": "Day10/assets/tb3-pi-power-led.jpg",
+      "bytes": 189064,
+      "sha256": "3d487bf3a1eaae4ea6d73bab412b2448c3f98d7d61973974f93cb21275e5b391"
+    },
+    {
+      "path": "Day10/assets/tb3-power-and-charger.jpg",
+      "bytes": 113083,
+      "sha256": "469c4def8fbb786a9ff5500ac954b057f1ebfddf66d04d033fb6f26ddaaaa129"
+    },
+    {
+      "path": "Day10/assets/turtlebot3-gazebo-teleop.webm",
+      "bytes": 1461548,
+      "sha256": "2be5180570d96b73412343c8960a5db3ce4c8edc4d0e048b56e0452574a54bc8"
+    },
+    {
+      "path": "Day10/day10_til-2026-12-11.md",
+      "bytes": 13186,
+      "sha256": "9312bee734b81256dad98afdc3d591a78ed33b8b560f30c533c8f14732711fcb"
+    },
+    {
+      "path": "Day11/code/manipulator_joint1_zero/Joint1Zero.h",
+      "bytes": 1116,
+      "sha256": "0ad264deec5957b30609205e771e7836a71a09288cebf1ab0ae2d5adb2e33e39"
+    },
+    {
+      "path": "Day11/code/manipulator_joint1_zero/add_gentle_release.py",
+      "bytes": 4698,
+      "sha256": "38ddeedfd33ff9364cfce365c3d2fd0584eaa0a07734de5448efc7eb93c640ea"
+    },
+    {
+      "path": "Day11/code/manipulator_joint1_zero/build.py",
+      "bytes": 9273,
+      "sha256": "ca7b14d15ad4d619ab15c26eefcaf04bcd766154943651554e65757a70af5743"
+    },
+    {
+      "path": "Day11/code/manipulator_joint1_zero/gentle_release.cpp.inc",
+      "bytes": 2709,
+      "sha256": "ba7e5134b04f22414bef2f3701e5b986a20fc1f659297d27ba250542ffaa2c89"
+    },
+    {
+      "path": "Day11/code/manipulator_joint1_zero/test_mapping.cpp",
+      "bytes": 1035,
+      "sha256": "621bd70c4f0d594da53967f711dfa912c099d2dd2d00b0207d24e49117acb246"
+    },
+    {
+      "path": "Day11/code/manipulator_joint1_zero/uploader_raw_serial.patch",
+      "bytes": 24674,
+      "sha256": "dd4ac8ea819b03600cfe40492144a81dc5b7b14aa5a93af4cd0a6175b3d1dfed"
+    },
+    {
+      "path": "TurtleRider/README.md",
+      "bytes": 17433,
+      "sha256": "704ff0b4b2e5ba65a90a858d8853bef52f2b7b1e7ff703211ec0828744bc4409"
+    },
+    {
+      "path": "TurtleRider/app.py",
+      "bytes": 9116,
+      "sha256": "049b153b9b1eabca63995eec0494629e3bcc629d86acb155a40eea44620939ee"
+    },
+    {
+      "path": "TurtleRider/askpass.py",
+      "bytes": 1007,
+      "sha256": "28ac44aaa84122cb257659e64640a3e580959b5e628faeed1fbfb2659195b131"
+    },
+    {
+      "path": "TurtleRider/core.py",
+      "bytes": 11419,
+      "sha256": "630fe6506e2745ee8f4549df48ad674870d6eab40273fec423d4d7ba7aa725e9"
+    },
+    {
+      "path": "TurtleRider/discovery.py",
+      "bytes": 2018,
+      "sha256": "8b90462cac59e9212204a57d14b87ffe133b4106991020933c6efb75bf4a6e8e"
+    },
+    {
+      "path": "TurtleRider/engine.py",
+      "bytes": 51205,
+      "sha256": "709f82f9ede789edcf76c01bc68c3079257d8a875eda16e6b5e2d802d2a1e39a"
+    },
+    {
+      "path": "TurtleRider/firmware/README.md",
+      "bytes": 4305,
+      "sha256": "b67fcd75069a8a01773681b1a883748fa47ed765d76dbd718701625612ae6ede"
+    },
+    {
+      "path": "TurtleRider/firmware/TurtleRiderRadio.h",
+      "bytes": 2230,
+      "sha256": "3ce2d478f8c133fe0670ec57405ff79d1bb782f9de7f018945547edca0b74aab"
+    },
+    {
+      "path": "TurtleRider/firmware/build_radio.py",
+      "bytes": 4831,
+      "sha256": "46a7f6e72aecb7926ade31c8207849987655ba14c9f4f70565c8c70a31180b7d"
+    },
+    {
+      "path": "TurtleRider/firmware/install_on_robot.py",
+      "bytes": 3592,
+      "sha256": "eecd93087a079b1a2b14147d4e9de62e483b4c3426915b865e1fc0a742b4a98b"
+    },
+    {
+      "path": "TurtleRider/firmware/manifest.json",
+      "bytes": 1098,
+      "sha256": "9fa3c5541555573fdd2715ee8d1631eaff7e1c8cefcc60596046d6683cfd882a"
+    },
+    {
+      "path": "TurtleRider/firmware/opencr_ld",
+      "bytes": 29240,
+      "sha256": "9ca99f1189532cc141e90a11d818404010268861fec67b68c76e07e38e81e6b6"
+    },
+    {
+      "path": "TurtleRider/firmware/prepare_build.py",
+      "bytes": 3114,
+      "sha256": "721336485d6971c6f3010890411143b3e9bf28392ee44a89b04ecfc6fc291a62"
+    },
+    {
+      "path": "TurtleRider/firmware/radio.patch",
+      "bytes": 1965,
+      "sha256": "22b9431a35898e15c132552fb80932264944ca44f90279091a4edf671b480b92"
+    },
+    {
+      "path": "TurtleRider/firmware/turtlerider_waffle_radio.bin",
+      "bytes": 139676,
+      "sha256": "b5fc796c773461e41015bc7c1bd2c45df29fbd95effe42a8c173b23e6058248e"
+    },
+    {
+      "path": "TurtleRider/firmware/turtlerider_waffle_radio.opencr",
+      "bytes": 140964,
+      "sha256": "07ca4da8fab8fb0aaac5df18cb8d3962f6ec5a2901f3a4bd37493f6ed9ac8ceb"
+    },
+    {
+      "path": "TurtleRider/firmware/upstream_sources.json",
+      "bytes": 2031,
+      "sha256": "b34cf5487ef4c7062003711112eb14b08a314f85d2c1b67fbe8e12f5107244c7"
+    },
+    {
+      "path": "TurtleRider/firmware/waffle_stock_restore.opencr",
+      "bytes": 139980,
+      "sha256": "99153fd9533ebe9c7b6ab3f4150ad60096fd0eacac72f7c20fabc658735090ad"
+    },
+    {
+      "path": "TurtleRider/firmware_install.py",
+      "bytes": 2621,
+      "sha256": "657018db343482d65ee36bce3408678bf56ceced8aa61d81cee5056564c76693"
+    },
+    {
+      "path": "TurtleRider/manipulator.launch.py",
+      "bytes": 2129,
+      "sha256": "50268834915d25f64e30fc82510f5b9799d1c8bc39a43724727f8e5786a623e9"
+    },
+    {
+      "path": "TurtleRider/manipulator.py",
+      "bytes": 13280,
+      "sha256": "3f524ee8c6a9925ef998839cb5f57af83a06f12d444ee659a441c852dbf974f6"
+    },
+    {
+      "path": "TurtleRider/manipulator_build.py",
+      "bytes": 4494,
+      "sha256": "e7908c8c05f16a1c87e68958c8ee551ce34880093f1507bb73196ca9c63fdd15"
+    },
+    {
+      "path": "TurtleRider/manipulator_config.json",
+      "bytes": 264,
+      "sha256": "6636630bda9af5618b8e4068605ec0940f67f52d240dad5b454205b2853f2f84"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/ArmMotion.h",
+      "bytes": 4703,
+      "sha256": "b65e98654c8607aa18607a0786d6345daef945f1a2e4564c850d825bc853f014"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/ArmTorque.h",
+      "bytes": 4678,
+      "sha256": "1162ca094542309277b03fb9570a06175b5fcb1047c8e70df752541a85b8afa2"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/build.py",
+      "bytes": 1378,
+      "sha256": "e4ca9003c18ba0424ac6db26d49fd0292db50bf5cd39fe989a139b59344db07a"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/install_on_robot.py",
+      "bytes": 5093,
+      "sha256": "eb10a0db3e2cb0824e0a457d15741b36aabbffc31198bef1ed465f3a83001234"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/joint1_zero.patch",
+      "bytes": 13073,
+      "sha256": "67acbf1bfec24276758eac67776f8c9b886bd03827391caaeeebca22df862ab0"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/manifest.json",
+      "bytes": 1679,
+      "sha256": "99688457b015ed371d619c4e06b687ea53fdf64636784b621aefc11b661f6476"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/motor_bus.cpp.inc",
+      "bytes": 2113,
+      "sha256": "f437079868d478d75a50c8682c4e3c9ef1a473e838fb7f0df624ade4a58d00f0"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/physical_result.json",
+      "bytes": 748,
+      "sha256": "8f2b627879a1138d876c3c763f9402a78b08b00cc84595c87b81ccae238f5f7b"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/prepare.py",
+      "bytes": 4475,
+      "sha256": "3f30d22dbe52b30e4d26ad3c7f6fe5acf29d709a615534605c71b5796238da9c"
+    },
+    {
+      "path": "TurtleRider/manipulator_firmware/turtlerider_manipulator.opencr",
+      "bytes": 144532,
+      "sha256": "108f64767da7bfd0bceec0dcf04513d7da623ff139b8a44131230a4e6722db5c"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/CHANGELOG.rst",
+      "bytes": 638,
+      "sha256": "653d304eb45755490b63f5260883253b586e3f29e4b022dd68b93798d478d11a"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/CMakeLists.txt",
+      "bytes": 2319,
+      "sha256": "68653e8d2076630db2c9bfdc4e53c2c86ae587193d1efba91d21d12d82e3dfde"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/include/turtlebot3_manipulation_hardware/ArmMotion.h",
+      "bytes": 6286,
+      "sha256": "d02b5a20a0a7cc0e005b316a318cc4d6de53d1197d42d48741977cf4e1d2dddd"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/include/turtlebot3_manipulation_hardware/dynamixel_sdk_wrapper.hpp",
+      "bytes": 1753,
+      "sha256": "81a11fb12be77d4a417cda7361b5ac339c8b8a89728e874c65e0d59d135fe649"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/include/turtlebot3_manipulation_hardware/opencr.hpp",
+      "bytes": 4007,
+      "sha256": "c6d11f2ae6540f12a1f5a49c5a6345717403e9afc4ce8c43ab2d53bc5fbdf0fc"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/include/turtlebot3_manipulation_hardware/opencr_control_table.hpp",
+      "bytes": 5552,
+      "sha256": "c940e3907577725dbdd19978250a91c03ac59c65cc6c3161d6e14b6737ba6ed3"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/include/turtlebot3_manipulation_hardware/opencr_definitions.hpp",
+      "bytes": 2570,
+      "sha256": "1520f8baae335bf14d2f4d9170df0be48a8085e617a2bf5f28178ff674e1a487"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/include/turtlebot3_manipulation_hardware/turtlebot3_manipulation_system.hpp",
+      "bytes": 5153,
+      "sha256": "8ec904e14ba11924f706abca7b7ba5f0079faceb446af20b66af80b0232969ae"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/include/turtlebot3_manipulation_hardware/visibility_control.h",
+      "bytes": 2560,
+      "sha256": "2e8f2878339df7047c9f7ff67d2d8a2c80143593a8662f68390e89e132a59a85"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/package.xml",
+      "bytes": 1142,
+      "sha256": "bbee5017d0f53103d29269f704a70147fb9f583c11cff77e144d9ef4cf3ee08e"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/src/arm_interface.cpp",
+      "bytes": 9877,
+      "sha256": "252f42085eb3c0b29b5b5d189169c60197dc5f4656ad65e5780a75949652415c"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/src/dynamixel_sdk_wrapper.cpp",
+      "bytes": 3537,
+      "sha256": "3f0ad8d835d2c0876efc165acd8e4fe4fd1335be89b9c2d77f88fad7879521a7"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/src/opencr.cpp",
+      "bytes": 15745,
+      "sha256": "0498a5294e4e8a61a9e1a07ec69b4ae4252e57ddce9430317fe1fd32e5837908"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/src/turtlebot3_manipulation_system.cpp",
+      "bytes": 13015,
+      "sha256": "4ac5b4187412184ab366bdf167b4856ce251ab41025c856871868066e03dd535"
+    },
+    {
+      "path": "TurtleRider/manipulator_hardware/turtlebot3_manipulation_hardware/turtlebot3_manipulation_hardware.xml",
+      "bytes": 378,
+      "sha256": "7b08ac3089215731ce27a2545490dbb5e74227af02593fa9339d97e6de8f8f5d"
+    },
+    {
+      "path": "TurtleRider/manual.launch.py",
+      "bytes": 892,
+      "sha256": "f9ecbcb7f1778a90156c3d7238283dcb58a57c2cbe38991e90f54f3a5847f2db"
+    },
+    {
+      "path": "TurtleRider/nav_config.py",
+      "bytes": 2302,
+      "sha256": "48da48bee55d26bcfc8566e6ef6a3db35aabe376c776243e64e20dac4938ca78"
+    },
+    {
+      "path": "TurtleRider/radio.py",
+      "bytes": 3323,
+      "sha256": "57748d41ed9c74ce7f44928143a7a4557b874e866ad58f48e48f8781b4b602a0"
+    },
+    {
+      "path": "TurtleRider/robot.py",
+      "bytes": 34216,
+      "sha256": "652d2b0d6050002a449697bbdeb7ce31635ffd7f8b1c5eeac833a335c369b826"
+    },
+    {
+      "path": "TurtleRider/robot_geometry.json",
+      "bytes": 266,
+      "sha256": "9bfa60558eb7d85d849de622fa31603b14cb211f2ccac7cdbd4b7b27c8f8ba45"
+    },
+    {
+      "path": "TurtleRider/robot_geometry.py",
+      "bytes": 4162,
+      "sha256": "0bb425ceb47527337252e5be4eddad9aa5b67347757ad7bef8f57f8694521991"
+    },
+    {
+      "path": "TurtleRider/robot_power.py",
+      "bytes": 4885,
+      "sha256": "0d56fe76baebc30f579ea35bf2196d52caadfdd3da2b5af5dda418c7282beec9"
+    },
+    {
+      "path": "TurtleRider/run.sh",
+      "bytes": 305,
+      "sha256": "c6ebb5195bf2df9a7412df6c0998e7bc5c179069fe5486056c271fbb22d1b28d"
+    },
+    {
+      "path": "TurtleRider/tests/check_manipulator_bridge.py",
+      "bytes": 4099,
+      "sha256": "4bbc8eaef50c902ecd35df7ded14d510d31058a95fdf81b64fc51e8de52cd1b5"
+    },
+    {
+      "path": "TurtleRider/tests/check_manual_pipeline.py",
+      "bytes": 5523,
+      "sha256": "13a9a49f7ae7e78b61c6adcea640bf794d56e05cdf2ea154f0b06e53a763e31d"
+    },
+    {
+      "path": "TurtleRider/tests/check_radio_bridge.py",
+      "bytes": 2049,
+      "sha256": "75b5d311c033e4bc644bd5c8e7216c7023b0ba79e156491918c87df9bee6a0d1"
+    },
+    {
+      "path": "TurtleRider/tests/check_ros_bridge.py",
+      "bytes": 5976,
+      "sha256": "bb586e82b88a90be91c0cc66f2d7515a85cd3996a80207ebaa1a61f14eb59432"
+    },
+    {
+      "path": "TurtleRider/tests/test_arm_motion.cpp",
+      "bytes": 2044,
+      "sha256": "44bf0fd0a96380a408293c84aef8261b001e623d402b33bf056430cc9b157c7e"
+    },
+    {
+      "path": "TurtleRider/tests/test_arm_sliders.cpp",
+      "bytes": 2897,
+      "sha256": "1cd3c690ef630871760c1ae54583e6c39fbfe91a284f00c751d8d3758a80ae81"
+    },
+    {
+      "path": "TurtleRider/tests/test_arm_sliders.py",
+      "bytes": 2714,
+      "sha256": "09a669e5a8b94b1a24dde3e70eb304808a9ed2da547fee7742223f4857cc22d9"
+    },
+    {
+      "path": "TurtleRider/tests/test_arm_torque.cpp",
+      "bytes": 3184,
+      "sha256": "1d6c217a95553bcf7e660e0f3ecafc0356ff55d7aadb8bd8fe7de4cf9f194637"
+    },
+    {
+      "path": "TurtleRider/tests/test_core.py",
+      "bytes": 6570,
+      "sha256": "ca9a52c15a653ba0388a9212337d12f54dc04cf40b3a7689f96608ebc0c19963"
+    },
+    {
+      "path": "TurtleRider/tests/test_discovery.py",
+      "bytes": 3708,
+      "sha256": "f713469982a9940711c7ec4596b2052698494996eb58f65f34394f24155d4e89"
+    },
+    {
+      "path": "TurtleRider/tests/test_geometry.cjs",
+      "bytes": 575,
+      "sha256": "7a805dca8f519d914fdb5aae0ce56a2b8dd7e0c449e21d38be41f34fced79b60"
+    },
+    {
+      "path": "TurtleRider/tests/test_http.py",
+      "bytes": 4742,
+      "sha256": "408b89298e61e24b09f67dcf626937ec323a4c4d3c87808cbcce089e31c1fe04"
+    },
+    {
+      "path": "TurtleRider/tests/test_loading.py",
+      "bytes": 3178,
+      "sha256": "6de50630efce9639a99672c179c4f230318d4a9ae7e3ac663b3138bad0b4fff6"
+    },
+    {
+      "path": "TurtleRider/tests/test_manipulator.py",
+      "bytes": 5459,
+      "sha256": "70e22488d9f40a816573743e6bdd241e220037fceae6e98b121089c30515ede7"
+    },
+    {
+      "path": "TurtleRider/tests/test_manual_profiles.py",
+      "bytes": 6510,
+      "sha256": "653203902c92e1153fbeb6cc2376763e00a076f863a9c23d48be31f8f7df491c"
+    },
+    {
+      "path": "TurtleRider/tests/test_radio.py",
+      "bytes": 4656,
+      "sha256": "0f477286a63a0a8c374257f78ef3d3dfd625fde99207899459c401b072e712e8"
+    },
+    {
+      "path": "TurtleRider/tests/test_radio_firmware.cpp",
+      "bytes": 2362,
+      "sha256": "e55ddc63ab729a27dfecb2735821ce69762f54274450efe3ccdb0f3ac4fe1acd"
+    },
+    {
+      "path": "TurtleRider/tests/test_reconnect_takeover.py",
+      "bytes": 6537,
+      "sha256": "24632cad0b43b3567a0c01e73225a3f787deff44d190b8ab92a0d41e8baf1e64"
+    },
+    {
+      "path": "TurtleRider/tests/test_recovery_limits.py",
+      "bytes": 5039,
+      "sha256": "dfe86bd38aa5b8b4707193ff40d905aea6dd71b1e56d1f1370b2aa48d6681e72"
+    },
+    {
+      "path": "TurtleRider/tests/test_robot_geometry.py",
+      "bytes": 1192,
+      "sha256": "889bfffc383e16f37246f037eef5d43ed88446ddf19de9a90bde0f28d95dad8b"
+    },
+    {
+      "path": "TurtleRider/tests/test_session_power.py",
+      "bytes": 5654,
+      "sha256": "064ff2783e6bab99ba1bfd0e6d02932644b282cc2fa7846305b6d969cdc1f93c"
+    },
+    {
+      "path": "TurtleRider/tools/README.md",
+      "bytes": 984,
+      "sha256": "0f7cbb7c26892e7240ec19ad4c028e9192f0399ab8b1b8d95fe92efc9cbb700c"
+    },
+    {
+      "path": "TurtleRider/tools/find_robot.sh",
+      "bytes": 3024,
+      "sha256": "37b0a2ab895d782f269f63e1906112fcd7642bc417ef8f234d5137121790f854"
+    },
+    {
+      "path": "TurtleRider/web/app.js",
+      "bytes": 29303,
+      "sha256": "e883cdb37c89153bcfd2e1c23fc1c1974b558168ce074c99fe28a01a5fb9a154"
+    },
+    {
+      "path": "TurtleRider/web/geometry.js",
+      "bytes": 500,
+      "sha256": "dfb6eb208a1dbce1d0d199ec789ce1f013464dcdec6699674360a09eb5e3e457"
+    },
+    {
+      "path": "TurtleRider/web/index.html",
+      "bytes": 9462,
+      "sha256": "83ca06bee138aa75545f95665746dd6ac933333e007c12076cd2e4293cab431c"
+    },
+    {
+      "path": "TurtleRider/web/style.css",
+      "bytes": 17320,
+      "sha256": "26ff425e552461fd26f54bb7fb2b56e8b9af80bd99f9f9c551285a4c78177d3b"
+    }
+  ]
+}

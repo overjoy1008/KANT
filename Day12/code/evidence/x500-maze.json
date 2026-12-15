@@ -1,0 +1,26 @@
+{
+  "handoff_s": 22.272000000000162,
+  "node_count": 18,
+  "optimal_m": 12.92,
+  "solo": {
+    "total_s": 213.08400000000006,
+    "driving_s": 213.08400000000006,
+    "edges": 41,
+    "grid_m": 31.16,
+    "trace_m": 31.34759119481999,
+    "revisits": 11,
+    "reversals": 2,
+    "scans": 41
+  },
+  "team": {
+    "total_s": 107.34400000000005,
+    "driving_s": 85.03199999999993,
+    "edges": 17,
+    "grid_m": 12.92,
+    "trace_m": 12.969112408025545,
+    "revisits": 0,
+    "reversals": 0,
+    "scans": 17
+  },
+  "saved_pct": 49.623622608924165
+}

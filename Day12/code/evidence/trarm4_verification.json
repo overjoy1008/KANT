@@ -1,0 +1,60 @@
+{
+  "firmware_version": "TRARM4",
+  "firmware_sha256": "108f64767da7bfd0bceec0dcf04513d7da623ff139b8a44131230a4e6722db5c",
+  "firmware_library_sources_verified": true,
+  "firmware_has_protocol_magic": true,
+  "torque_header_sha256": "1162ca094542309277b03fb9570a06175b5fcb1047c8e70df752541a85b8afa2",
+  "host_hardware_build": "passed",
+  "targeted_tests": "14 passed",
+  "full_tests_before_final_cpp_fixes": "70 passed",
+  "ros_fake_integration": {
+    "passed": true,
+    "calls": [
+      "on",
+      "hold",
+      "hold"
+    ],
+    "torque_after_disconnect_and_close": 1,
+    "lease_publishing_stopped": true,
+    "domain": 218,
+    "physical_robot_connected": false
+  },
+  "firmware_applied": true,
+  "board_restarts": 1,
+  "physical_trial": {
+    "passed": true,
+    "robot": "tb3-52",
+    "firmware": "TRARM4",
+    "on_ramp_seconds_observed": 4.103,
+    "off_ramp_seconds_observed": 4.106,
+    "neutral_pose_reached": true,
+    "link_loss_holds_torque": true,
+    "link_loss_max_joint_shift_degrees": 0.0879,
+    "max_measured_linear_mps": 0.0,
+    "max_measured_angular_rps": 0.0,
+    "final_torque": 0,
+    "final_phase": "off",
+    "final_joints": {
+      "gripper_left_joint": -0.0,
+      "gripper_right_joint": -0.0,
+      "joint1": 0.14726215563702155,
+      "joint2": -2.1015536794033283,
+      "joint3": 1.5079031144915853,
+      "joint4": 0.624330180669456,
+      "wheel_left_joint": 4.312019994746537,
+      "wheel_right_joint": 4.1417481272912315
+    },
+    "approved_board_restarts": 1,
+    "additional_board_restarts": 0
+  },
+  "robot_hardware_build": "passed",
+  "pending_remote_image": "~/turtlerider-manipulator/pending/108f64767da7/turtlerider_manipulator.opencr",
+  "robot_readback": {
+    "protocol": 878326090,
+    "ready": 1,
+    "state": 2,
+    "torque": 0,
+    "voltage": 12.15,
+    "millis": 8847
+  }
+}

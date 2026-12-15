@@ -1,0 +1,162 @@
+{
+  "robot": "tb3-52",
+  "ip": "10.2.160.71",
+  "appendix": "Day10/부록_TB3_매니퓰레이션_조립후_세팅_Jazzy.pdf",
+  "ros_domain_id": 52,
+  "phase": "turtlerider_manipulator_on_off_verified",
+  "completed": [
+    "SSH identity verified",
+    "OpenCR /dev/ttyACM0 and LiDAR /dev/tb3_lidar detected",
+    "robot bashrc and radio receipt backed up",
+    "original course sources copied",
+    "notebook page56 environment prepared",
+    "page38 original usb_to_dxl uploaded (payload unchanged, CRC verified)",
+    "page39 seven motors detected: IDs 1,2 models1030; IDs11-15 models1020",
+    "page39 Return Delay Time: all 250 -> 0, reread all 0",
+    "page56 notebook packages installed",
+    "page33 original rest installer finished: two manipulation packages built, environment and USB rules set",
+    "page44 official turtlebot3_manipulation V230127R1 flashed, CRC DA11C4, uploader exit 0",
+    "page46 Ubuntu reboot completed, OpenCR and LiDAR reappeared",
+    "page49 five controllers configured and activated; one startup status-packet warning only",
+    "page52 and page57 five controllers active from robot and laptop",
+    "page53 initial gripper near zero; all eight joint state entries read",
+    "page60 neutral pose action SUCCEEDED/error0; joint sensors read back near target",
+    "page61 open/close/neutral gripper actions all SUCCEEDED/reached_goal true",
+    "user requested arm front correction; original joint1 limit ±162 degrees; no 180-degree goal sent",
+    "LiDAR X=-0.005m provisional calibration written to both robot descriptions and TurtleRider",
+    "13 geometry/manual-profile tests passed",
+    "bringup shut down after user supported arm; controller process absent; Ubuntu poweroff exit0",
+    "2026-12-15: ID11 changed to extended position mode4; homing offset0 and drive mode0 preserved; clockwise turn measured 180.3516 degrees",
+    "J1CW180R3 CRC DD5D62 verified; front zero and ±180-degree software limits applied",
+    "New zero and ±15-degree physical trials succeeded; returned to original supported pose",
+    "Normal bringup exit retained torque ON; supported release took 4.194 seconds and finished OFF",
+    "Partial motor replies rejected before position holds; no automatic board reset on communication errors",
+    "2026-12-15: Appendix p60 forward pose and neutral return SUCCEEDED using per-step joint changes below 0.3 rad",
+    "Live base_link -> base_scan TF verified: (-0.005, 0, 0.122) m",
+    "P61 open succeeded; close aborted on contact with a paper cup already between jaws. User supported it; opening succeeded.",
+    "Appendix p61 empty gripper open/close/reset all SUCCEEDED",
+    "Appendix p62 identical 0.24rad move commanded with 3s and 6s; both SUCCEEDED",
+    "Appendix p62 joint1 +0.5/-0.5rad and neutral return SUCCEEDED",
+    "Appendix p62 paper cup grasp physically confirmed after contact/stall, carried to neutral and released into user support",
+    "Returned to original physical support; normal bringup stopped; supported release 4.195s, torque OFF; no arm processes remain",
+    "Pi boot ID unchanged and OpenCR uptime increased through the exercise; no board reboot performed",
+    "2026-12-15: user-approved TRARM4 upload, CRC DFF1B6 verified; exactly one OpenCR restart",
+    "TurtleRider On/Off physical trial passed: MCU-local 4s PWM caps, slow robot-side neutral/rest trajectories",
+    "Laptop backend frozen for 3s: arm held torque ON; maximum joint shift 0.0879 degrees; no automatic motion resume",
+    "Returned to saved support pose and released over 4.106s; torque OFF; no wheel motion commands"
+  ],
+  "pending": [],
+  "physical_clearance_confirmed": true,
+  "turtlerider_integration": true,
+  "page33_rest_exit": 0,
+  "page33_built_packages": [
+    "turtlebot3_manipulation_description",
+    "turtlebot3_manipulation_bringup"
+  ],
+  "firmware": {
+    "name": "turtlebot3_manipulation",
+    "version": "TRARM4",
+    "crc": "DFF1B6",
+    "sha256": "108f64767da7bfd0bceec0dcf04513d7da623ff139b8a44131230a4e6722db5c",
+    "protocol_magic": "0x345a314a"
+  },
+  "reboot_command": "sudo reboot; SSH disconnected during reboot",
+  "reboot_verified": true,
+  "devices_after_reboot": [
+    "/dev/ttyACM0",
+    "/dev/tb3_lidar -> ttyUSB0"
+  ],
+  "controllers_active_verified": 5,
+  "gripper_original_actions_succeeded": true,
+  "arm_neutral_action_succeeded": true,
+  "arm_clockwise_180_sent": true,
+  "arm_joint1_original_limit_degrees": [
+    -162,
+    162
+  ],
+  "lidar_calibration": {
+    "x": -0.005,
+    "y": 0,
+    "z": 0.122,
+    "provisional": true,
+    "active_after_next_bringup": false,
+    "live_tf_verified": true,
+    "live_xyz": {
+      "x": -0.005,
+      "y": 0.0,
+      "z": 0.122
+    }
+  },
+  "robot_ubuntu_poweroff_requested": false,
+  "arm_neutral_measured_rad": {
+    "joint1": -0.00153398,
+    "joint2": -0.99708751,
+    "joint3": 0.72710689,
+    "joint4": 0.30219422,
+    "gripper_left_joint": 0.0
+  },
+  "turtlerider_changes": "LiDAR calibration, single serial owner, gradual Manipulator On/Off and connection-loss pose hold",
+  "robot_poweroff_command_exit": null,
+  "physical_remount_deferred": true,
+  "physical_remount_required": false,
+  "arm_joint1_calibrated_limit_degrees": [
+    -180,
+    180
+  ],
+  "arm_joint1_zero": "camera-facing; originally clockwise 180 degrees from the old zero",
+  "arm_current_torque": "OFF on user-confirmed physical support",
+  "arm_launch": "~/start_calibrated_arm.sh",
+  "normal_stop": "hold current arm pose and torque",
+  "supported_release_seconds": 4.195,
+  "hard_power_loss_or_reset": "physical support required; cannot guarantee a software ramp",
+  "calibration_details": "manipulator_joint1_zero/status.json",
+  "arm_forward_action_succeeded": true,
+  "arm_forward_target": [
+    0.0,
+    0.5,
+    0.1,
+    0.4
+  ],
+  "appendix_trial_details": "manipulator_appendix/result.json",
+  "paper_cup_test_completed": true,
+  "board_restarts_during_appendix_tests": 0,
+  "board_restart_requires_explicit_user_permission": true,
+  "robot_ubuntu_state": "ON; SSH available",
+  "optional_not_executed": [
+    "Appendix p67 instructor-only RC100 custom-firmware demo"
+  ],
+  "previous_firmware_before_turtlerider": {
+    "name": "turtlebot3_manipulation",
+    "version": "J1CW180R3",
+    "crc": "DD5D62",
+    "sha256": "d4d6d373f367331137806c8ffa4d3e211b48daa379e1236265f8d049d46727f9",
+    "protocol_magic": "0x325a314a"
+  },
+  "turtlerider_ros_domain_id": 82,
+  "turtlerider_manipulator_trial": {
+    "passed": true,
+    "robot": "tb3-52",
+    "firmware": "TRARM4",
+    "on_ramp_seconds_observed": 4.103,
+    "off_ramp_seconds_observed": 4.106,
+    "neutral_pose_reached": true,
+    "link_loss_holds_torque": true,
+    "link_loss_max_joint_shift_degrees": 0.0879,
+    "max_measured_linear_mps": 0.0,
+    "max_measured_angular_rps": 0.0,
+    "final_torque": 0,
+    "final_phase": "off",
+    "final_joints": {
+      "gripper_left_joint": -0.0,
+      "gripper_right_joint": -0.0,
+      "joint1": 0.14726215563702155,
+      "joint2": -2.1015536794033283,
+      "joint3": 1.5079031144915853,
+      "joint4": 0.624330180669456,
+      "wheel_left_joint": 4.312019994746537,
+      "wheel_right_joint": 4.1417481272912315
+    },
+    "approved_board_restarts": 1,
+    "additional_board_restarts": 0
+  }
+}

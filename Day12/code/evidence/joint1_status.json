@@ -1,0 +1,314 @@
+{
+  "run": "20261215-486e16",
+  "robot": "tb3-52",
+  "ip": "10.2.160.71",
+  "stage": "calibration_motion_and_gentle_release_verified",
+  "motion_authorized": true,
+  "physical_clearance_confirmed": true,
+  "stock_sha256": "f259db3f0b23134faafac9656465afc8f30bf87a0cbb90aac54b0a175fbd1ab5",
+  "stock_version": "V230127R1",
+  "firmware_sha256": "d4d6d373f367331137806c8ffa4d3e211b48daa379e1236265f8d049d46727f9",
+  "physical_support_confirmed": true,
+  "firmware_readback": {
+    "magic": "0x325a314a",
+    "ready": true,
+    "physical_home_tick": 0,
+    "logical_joint1_tick": 2144,
+    "joint1_rad": 0.14726215563702155
+  },
+  "release_result": {
+    "seconds": 4.194,
+    "before_torque": 1,
+    "torque": 0,
+    "before": [
+      2144,
+      678,
+      3036,
+      2453,
+      2040
+    ],
+    "after": [
+      2144,
+      678,
+      3036,
+      2453,
+      2040
+    ],
+    "max_shift_degrees": 0.0879,
+    "samples": [
+      {
+        "seconds": 0.018,
+        "progress": 0,
+        "state": 0
+      },
+      {
+        "seconds": 0.441,
+        "progress": 10,
+        "state": 1
+      },
+      {
+        "seconds": 0.861,
+        "progress": 21,
+        "state": 1
+      },
+      {
+        "seconds": 1.223,
+        "progress": 30,
+        "state": 1
+      },
+      {
+        "seconds": 1.641,
+        "progress": 40,
+        "state": 1
+      },
+      {
+        "seconds": 2.061,
+        "progress": 51,
+        "state": 1
+      },
+      {
+        "seconds": 2.423,
+        "progress": 60,
+        "state": 1
+      },
+      {
+        "seconds": 2.843,
+        "progress": 70,
+        "state": 1
+      },
+      {
+        "seconds": 3.263,
+        "progress": 81,
+        "state": 1
+      },
+      {
+        "seconds": 3.623,
+        "progress": 90,
+        "state": 1
+      },
+      {
+        "seconds": 4.044,
+        "progress": 100,
+        "state": 2
+      }
+    ]
+  },
+  "range_degrees": [
+    -180,
+    180
+  ],
+  "normal_stop": "hold position and keep torque",
+  "current_arm_torque": "OFF on original physical support",
+  "robot_launch": "~/start_calibrated_arm.sh",
+  "motion_result": {
+    "board_reset": false,
+    "steps": [
+      {
+        "label": "Lift to neutral",
+        "target": [
+          0.14726215563702155,
+          -1.0,
+          0.7,
+          0.3
+        ],
+        "measured": [
+          0.14726215563702155,
+          -1.009359358428752,
+          0.7317088358214509,
+          0.30679615757712825
+        ],
+        "status": 4,
+        "error_code": 0
+      },
+      {
+        "label": "New camera-facing zero",
+        "target": [
+          0.0,
+          -1.0,
+          0.7,
+          0.3
+        ],
+        "measured": [
+          0.0030679615757712823,
+          -0.9986214929135524,
+          0.7240389318820226,
+          0.303728196001357
+        ],
+        "status": 4,
+        "error_code": 0
+      },
+      {
+        "label": "Clockwise 15 degrees",
+        "target": [
+          -0.2617993877991494,
+          -1.0,
+          0.7,
+          0.3
+        ],
+        "measured": [
+          -0.25924275315267337,
+          -0.9970875121256667,
+          0.7240389318820226,
+          0.303728196001357
+        ],
+        "status": 4,
+        "error_code": 0
+      },
+      {
+        "label": "Counterclockwise 15 degrees",
+        "target": [
+          0.2617993877991494,
+          -1.0,
+          0.7,
+          0.3
+        ],
+        "measured": [
+          0.25464081078901646,
+          -0.9986214929135524,
+          0.722504951094137,
+          0.303728196001357
+        ],
+        "status": 4,
+        "error_code": 0
+      },
+      {
+        "label": "Align with original support",
+        "target": [
+          0.14726215563702155,
+          -1.0,
+          0.7,
+          0.3
+        ],
+        "measured": [
+          0.1487961364249072,
+          -0.9986214929135524,
+          0.7240389318820226,
+          0.303728196001357
+        ],
+        "status": 4,
+        "error_code": 0
+      },
+      {
+        "label": "Return to original support pose",
+        "target": [
+          0.14726215563702155,
+          -2.1015536794033283,
+          1.5155730184310134,
+          0.6212622190936846
+        ],
+        "measured": [
+          0.14726215563702155,
+          -2.0938837754639,
+          1.509437095279471,
+          0.6166602767300278
+        ],
+        "status": 4,
+        "error_code": 0
+      }
+    ],
+    "supported_initial_pose": [
+      0.14726215563702155,
+      -2.1015536794033283,
+      1.5155730184310134,
+      0.6212622190936846
+    ],
+    "succeeded": true
+  },
+  "normal_stop_hold": {
+    "torque_after_normal_stop": 1,
+    "communication": 0,
+    "error": 0
+  },
+  "release_after_trial": {
+    "seconds": 4.194,
+    "before_torque": 1,
+    "torque": 0,
+    "before": [
+      2144,
+      679,
+      3034,
+      2451,
+      2040
+    ],
+    "after": [
+      2144,
+      678,
+      3034,
+      2452,
+      2040
+    ],
+    "max_shift_degrees": 0.0879,
+    "samples": [
+      {
+        "seconds": 0.009,
+        "progress": 0,
+        "state": 0
+      },
+      {
+        "seconds": 0.441,
+        "progress": 10,
+        "state": 1
+      },
+      {
+        "seconds": 0.861,
+        "progress": 21,
+        "state": 1
+      },
+      {
+        "seconds": 1.221,
+        "progress": 30,
+        "state": 1
+      },
+      {
+        "seconds": 1.641,
+        "progress": 40,
+        "state": 1
+      },
+      {
+        "seconds": 2.063,
+        "progress": 51,
+        "state": 1
+      },
+      {
+        "seconds": 2.423,
+        "progress": 60,
+        "state": 1
+      },
+      {
+        "seconds": 2.842,
+        "progress": 70,
+        "state": 1
+      },
+      {
+        "seconds": 3.264,
+        "progress": 81,
+        "state": 1
+      },
+      {
+        "seconds": 3.621,
+        "progress": 90,
+        "state": 1
+      },
+      {
+        "seconds": 4.044,
+        "progress": 100,
+        "state": 2
+      }
+    ]
+  },
+  "board_resets_during_motion_trial": 0,
+  "firmware_version": "J1CW180R3",
+  "firmware_crc": "DD5D62",
+  "full_range_motion_tested": false,
+  "small_angle_motion_tested_degrees": [
+    -15,
+    0,
+    15
+  ],
+  "time_control_note": "100Hz controller target produced 13-16ms loop overruns; all six trajectory actions succeeded. Rate tuning deferred.",
+  "pending": [],
+  "turtlerider_arm_ui_integration": false,
+  "appendix_followup": "../manipulator_appendix/result.json",
+  "board_restart_requires_explicit_user_permission": true,
+  "appendix_followup_completed": true
+}

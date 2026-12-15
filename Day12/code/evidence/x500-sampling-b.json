@@ -1,0 +1,8 @@
+{
+  "selected": 3,
+  "minimum_lift_m": 0.07254728296379852,
+  "max_idle_motion_m": 0.0,
+  "drone_error_m": 0.012842144256948391,
+  "travel_m": 4.345829840239347,
+  "time_to_handoff": 33.4079999999999
+}

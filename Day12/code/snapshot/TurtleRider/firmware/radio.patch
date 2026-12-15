@@ -1,0 +1,64 @@
+--- a/include/turtlebot3/turtlebot3_sensor.h
++++ b/include/turtlebot3/turtlebot3_sensor.h
+@@ -41,6 +41,8 @@
+   int trig;
+   int echo;
+ }SonarPin;
++
++#include <TurtleRiderRadio.h>
+ 
+ class Turtlebot3Sensor
+ {
+@@ -93,6 +95,7 @@
+   void initLED(void);
+   void setLedPattern(double linear_vel, double angular_vel);
+  private:
++  TurtleRiderRadio radio_;
+   cIMU imu_;
+   OLLO ollo_;
+ 
+--- a/src/turtlebot3/turtlebot3_sensor.cpp
++++ b/src/turtlebot3/turtlebot3_sensor.cpp
+@@ -139,6 +139,7 @@
+ 
+ void Turtlebot3Sensor::onMelody()
+ {
++  if (radio_.update(millis())) return;
+   static uint8_t pre_note_number = 7, current_note_number;
+   static uint32_t pre_time;
+   static uint32_t note_duration, pause_time_ms_between_notes;
+@@ -174,6 +175,16 @@
+ 
+ void Turtlebot3Sensor::makeMelody(uint8_t index)
+ {
++  if (radio_.command(index, millis())) {
++    is_melody_play_complete_ = true;
++    return;
++  }
++  if (index == 1) {
++    radio_.startup(millis());
++    is_melody_play_complete_ = true;
++    return;
++  }
++  radio_.cancel();
+   const uint16_t NOTE_C4 = 262;
+   const uint16_t NOTE_D4 = 294;
+   const uint16_t NOTE_E4 = 330;
+--- a/src/turtlebot3/turtlebot3.cpp
++++ b/src/turtlebot3/turtlebot3.cpp
+@@ -86,6 +86,7 @@
+ * Declaration for sensors
+ *******************************************************************************/
+ static Turtlebot3Sensor sensors;
++static uint32_t turtlerider_radio_magic = 0x31525254;
+ 
+ /*******************************************************************************
+ * Declaration for diagnosis
+@@ -418,6 +419,7 @@
+   dxl_slave.addControlItem(ADDR_BATTERY_PERCENT, control_items.bat_percent_x100);
+   // Items for Buzzer
+   dxl_slave.addControlItem(ADDR_SOUND, control_items.buzzer_sound);
++  dxl_slave.addControlItem(400, turtlerider_radio_magic);
+   // Items for IMU
+   dxl_slave.addControlItem(ADDR_IMU_RECALIBRATION, control_items.imu_recalibration);
+   dxl_slave.addControlItem(ADDR_ANGULAR_VELOCITY_X, control_items.angular_vel[0]);

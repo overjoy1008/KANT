@@ -1,0 +1,10 @@
+{
+  "tb3-52": {
+    "neutral_pose": [0.0, -1.0, 0.7, 0.3],
+    "supported_pose": [0.0, -2.1015536794, 1.5109710761, 0.6273981422],
+    "supported_gripper_percent": 80.0,
+    "torque_ramp_seconds": 4.0,
+    "joint_step_rad": 0.24,
+    "seconds_per_step": 3.0
+  }
+}

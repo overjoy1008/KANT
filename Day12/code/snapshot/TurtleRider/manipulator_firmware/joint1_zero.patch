@@ -1,0 +1,308 @@
+--- a/include/turtlebot3/open_manipulator_driver.h
++++ b/include/turtlebot3/open_manipulator_driver.h
+@@ -18,6 +18,8 @@
+ #define OPEN_MANIPULATOR_DRIVER_H_
+ 
+ #include <Dynamixel2Arduino.h>
++#include "Joint1Zero.h"
++#include "ArmTorque.h"
+ 
+ 
+ enum JointMotorLocation{
+@@ -50,7 +52,7 @@
+ } joint_accel_info_t;
+ 
+ 
+-class OpenManipulatorDriver
++class OpenManipulatorDriver : public ArmTorqueBus
+ {
+  public:
+   OpenManipulatorDriver(Dynamixel2Arduino &dxl_param);
+@@ -82,7 +84,27 @@
+   bool write_profile_velocity_gripper(joint_accel_info_t &accel_info);
+   bool write_goal_current_gripper(joint_current_info_t &current_info);
+ 
++  bool joint1_zero_ready() const { return joint1_config_ok_ && joint1_zero_.ready(); }
++  int32_t joint1_zero_home() const { return joint1_zero_.home(); }
++
++  bool arm_initialize(uint32_t now) { return joint1_zero_ready() && arm_torque_.initialize(now); }
++  void arm_lease(uint32_t now) { arm_torque_.lease(now); }
++  bool arm_command(uint8_t value,uint32_t now) {
++    if(value==0x5A)return arm_torque_.hold(now);
++    if(!joint1_zero_ready())return false;
++    return value==0xA6?arm_torque_.enable(now):(value==0xA5?arm_torque_.release(now):false);
++  }
++  void arm_tick(uint32_t now) { arm_torque_.tick(now); }
++  uint8_t arm_state() const { return arm_torque_.state(); }
++  uint8_t arm_progress() const { return arm_torque_.progress(); }
+  private:
++  ArmTorque arm_torque_{*this};
++  bool sample(int32_t positions[5],uint16_t limits[5],uint16_t applied[5],bool enabled[5]) override;
++  bool hold() override;
++  bool caps(const uint16_t values[5]) override;
++  bool torque(bool enabled) override;
++  Joint1Zero joint1_zero_;
++  bool joint1_config_ok_ = false;
+   
+   bool is_ready(void);
+ 
+--- a/src/turtlebot3/open_manipulator_driver.cpp
++++ b/src/turtlebot3/open_manipulator_driver.cpp
+@@ -27,6 +27,11 @@
+ static ParamForSyncReadInst_t sync_read_param;
+ static ParamForSyncWriteInst_t sync_write_param;
+ static RecvInfoFromStatusInst_t read_result;
++static bool complete_joint_read(const ParamForSyncReadInst_t &request,const RecvInfoFromStatusInst_t &reply) {
++  if(reply.id_count!=request.id_count)return false;
++  for(int i=0;i<request.id_count;++i)if(reply.xel[i].id!=request.xel[i].id||reply.xel[i].length!=request.length||reply.xel[i].error!=0)return false;
++  return true;
++}
+ 
+ 
+ 
+@@ -83,6 +88,10 @@
+     }
+   }
+ 
++  joint1_config_ok_ = ret &&
++    dxl.readControlTableItem(ControlTableItem::OPERATING_MODE, motor_id_[JOINT_1]) == 4 &&
++    dxl.readControlTableItem(ControlTableItem::HOMING_OFFSET, motor_id_[JOINT_1]) == 0 &&
++    (dxl.readControlTableItem(ControlTableItem::DRIVE_MODE, motor_id_[JOINT_1]) & 1) == 0;
+   is_connected_ = ret;
+   
+   return ret;
+@@ -98,24 +107,9 @@
+ 
+ bool OpenManipulatorDriver::set_torque(bool onoff)
+ {
+-  bool ret = false;
+-  
+-  if (is_ready() == false) return false;
+-
+-  sync_write_param.addr = 64;
+-  sync_write_param.length = 1;
+-  sync_write_param.id_count = JOINT_MOTOR_NUM_MAX;
+-
+-  for (int i=0; i<JOINT_MOTOR_NUM_MAX; i++){
+-    sync_write_param.xel[i].data[0] = onoff;
+-  }
+-
+-  if(dxl.syncWrite(sync_write_param) == true){
+-    ret = true;
+-    torque_ = onoff;
+-  }
+-
+-  return ret;
++  (void)onoff;
++  if(!is_ready())return false;
++  return arm_torque_.hold(millis()); // Legacy ON/OFF requests cannot bypass the ramp.
+ }
+ 
+ bool OpenManipulatorDriver::get_torque()
+@@ -154,10 +148,11 @@
+   sync_read_param.length = 4;
+   sync_read_param.id_count = JOINT_MOTOR_NUM_MAX;
+ 
+-  if(dxl.syncRead(sync_read_param, read_result)){
++  if(dxl.syncRead(sync_read_param, read_result) && complete_joint_read(sync_read_param, read_result)){
+     for (int i=0; i<sync_read_param.id_count; i++) {
+       memcpy(&position_info.value[i], read_result.xel[i].data, read_result.xel[i].length);
+     }
++    if (joint1_zero_ready()) position_info.value[JOINT_1] = joint1_zero_.reported(position_info.value[JOINT_1]);
+     ret = true;
+   }
+ 
+@@ -174,10 +169,12 @@
+   sync_read_param.length = 4;
+   sync_read_param.id_count = JOINT_MOTOR_NUM_MAX;
+ 
+-  if(dxl.syncRead(sync_read_param, read_result)){
++  if(dxl.syncRead(sync_read_param, read_result) && complete_joint_read(sync_read_param, read_result)){
+     for (int i=0; i<sync_read_param.id_count; i++) {
+       memcpy(&position_info.value[i], read_result.xel[i].data, read_result.xel[i].length);
+     }
++    if (joint1_config_ok_) joint1_zero_.initialize(position_info.value[JOINT_1]);
++    if (joint1_zero_ready()) position_info.value[JOINT_1] = joint1_zero_.reported(position_info.value[JOINT_1]);
+     ret = true;
+   }
+ 
+@@ -194,7 +191,7 @@
+   sync_read_param.length = 4;
+   sync_read_param.id_count = JOINT_MOTOR_NUM_MAX;
+ 
+-  if(dxl.syncRead(sync_read_param, read_result)){
++  if(dxl.syncRead(sync_read_param, read_result) && complete_joint_read(sync_read_param, read_result)){
+     for (int i=0; i<sync_read_param.id_count; i++) {
+       memcpy(&velocity_info.value[i], read_result.xel[i].data, read_result.xel[i].length);
+     }
+@@ -214,7 +211,7 @@
+   sync_read_param.length = 2;
+   sync_read_param.id_count = JOINT_MOTOR_NUM_MAX;
+ 
+-  if(dxl.syncRead(sync_read_param, read_result)){
++  if(dxl.syncRead(sync_read_param, read_result) && complete_joint_read(sync_read_param, read_result)){
+     for (int i=0; i<sync_read_param.id_count; i++) {
+       memcpy(&current_info.value[i], read_result.xel[i].data, read_result.xel[i].length);
+     }
+@@ -234,7 +231,7 @@
+   sync_read_param.length = 4;
+   sync_read_param.id_count = JOINT_MOTOR_NUM_MAX;
+ 
+-  if(dxl.syncRead(sync_read_param, read_result)){
++  if(dxl.syncRead(sync_read_param, read_result) && complete_joint_read(sync_read_param, read_result)){
+     for (int i=0; i<sync_read_param.id_count; i++) {
+       memcpy(&accel_info.value[i], read_result.xel[i].data, read_result.xel[i].length);
+     }
+@@ -254,7 +251,7 @@
+   sync_read_param.length = 4;
+   sync_read_param.id_count = JOINT_MOTOR_NUM_MAX;
+ 
+-  if(dxl.syncRead(sync_read_param, read_result)){
++  if(dxl.syncRead(sync_read_param, read_result) && complete_joint_read(sync_read_param, read_result)){
+     for (int i=0; i<sync_read_param.id_count; i++) {
+       memcpy(&accel_info.value[i], read_result.xel[i].data, read_result.xel[i].length);
+     }
+@@ -274,7 +271,7 @@
+   sync_read_param.length = 2;
+   sync_read_param.id_count = JOINT_MOTOR_NUM_MAX;
+ 
+-  if(dxl.syncRead(sync_read_param, read_result)){
++  if(dxl.syncRead(sync_read_param, read_result) && complete_joint_read(sync_read_param, read_result)){
+     for (int i=0; i<sync_read_param.id_count; i++) {
+       memcpy(&current_info.value[i], read_result.xel[i].data, read_result.xel[i].length);
+     }
+@@ -287,15 +284,19 @@
+ bool OpenManipulatorDriver::write_goal_position_joint(joint_position_info_t &position_info)
+ {
+   bool ret = false;
+-
+-  if (is_ready() == false) return false;
+-
++  if(!arm_torque_.mayMove())return false;
++
++  if (is_ready() == false) return false;
++
++  int32_t joint1_raw;
++  if (!joint1_zero_ready() || !joint1_zero_.target(position_info.value[JOINT_1], joint1_raw)) return false;
+   sync_write_param.addr = 116;
+   sync_write_param.length = 4;
+   sync_write_param.id_count = JOINT_MOTOR_NUM_MAX - 1;
+ 
+   for (int i=0; i<sync_write_param.id_count; i++) {
+-    memcpy(sync_write_param.xel[i].data, &position_info.value[i], sync_write_param.length);
++    int32_t position = i == JOINT_1 ? joint1_raw : position_info.value[i];
++    memcpy(sync_write_param.xel[i].data, &position, sync_write_param.length);
+   }
+ 
+   if(dxl.syncWrite(sync_write_param)){
+@@ -371,6 +372,7 @@
+ bool OpenManipulatorDriver::write_goal_position_gripper(joint_position_info_t &position_info)
+ {
+   bool ret = false;
++  if(!arm_torque_.mayMove())return false;
+ 
+   if (is_ready() == false) return false;
+ 
+@@ -410,4 +412,45 @@
+   ret = dxl.writeControlTableItem(ControlTableItem::GOAL_CURRENT, motor_id_[GRIPPER], current_info.value[GRIPPER]);
+ 
+   return ret;
+-}+}
++static bool arm_read(Dynamixel2Arduino &dxl,uint16_t address,uint16_t size) {
++  sync_read_param.addr=address;sync_read_param.length=size;sync_read_param.id_count=JOINT_MOTOR_NUM_MAX;
++  return dxl.syncRead(sync_read_param,read_result)&&complete_joint_read(sync_read_param,read_result);
++}
++
++bool OpenManipulatorDriver::sample(int32_t positions[5],uint16_t limits[5],uint16_t applied[5],bool enabled[5]) {
++  if(!is_ready()||!arm_read(dxl,132,4))return false;
++  for(int i=0;i<5;++i)memcpy(&positions[i],read_result.xel[i].data,4);
++  if(!arm_read(dxl,36,2))return false;
++  for(int i=0;i<5;++i){memcpy(&limits[i],read_result.xel[i].data,2);if(limits[i]==0||limits[i]>885)return false;}
++  if(!arm_read(dxl,100,2))return false;
++  for(int i=0;i<5;++i){memcpy(&applied[i],read_result.xel[i].data,2);if(applied[i]>885)return false;}
++  if(!arm_read(dxl,64,1))return false;
++  for(int i=0;i<5;++i)enabled[i]=read_result.xel[i].data[0]!=0;
++  return true;
++}
++
++bool OpenManipulatorDriver::hold() {
++  if(!is_ready()||!arm_read(dxl,132,4))return false;
++  sync_write_param.addr=116;sync_write_param.length=4;sync_write_param.id_count=5;
++  for(int i=0;i<5;++i)memcpy(sync_write_param.xel[i].data,read_result.xel[i].data,4);
++  return dxl.syncWrite(sync_write_param);
++}
++
++bool OpenManipulatorDriver::caps(const uint16_t values[5]) {
++  if(!is_ready())return false;
++  sync_write_param.addr=100;sync_write_param.length=2;sync_write_param.id_count=5;
++  for(int i=0;i<5;++i)memcpy(sync_write_param.xel[i].data,&values[i],2);
++  if(!dxl.syncWrite(sync_write_param)||!arm_read(dxl,100,2))return false;
++  for(int i=0;i<5;++i){uint16_t value;memcpy(&value,read_result.xel[i].data,2);if(value!=values[i])return false;}
++  return true;
++}
++
++bool OpenManipulatorDriver::torque(bool enabled) {
++  if(!is_ready())return false;
++  sync_write_param.addr=64;sync_write_param.length=1;sync_write_param.id_count=5;
++  for(int i=0;i<5;++i)sync_write_param.xel[i].data[0]=enabled;
++  if(!dxl.syncWrite(sync_write_param)||!arm_read(dxl,64,1))return false;
++  for(int i=0;i<5;++i)if((read_result.xel[i].data[0]!=0)!=enabled)return false;
++  torque_=enabled;return true;
++}
+--- a/src/turtlebot3/turtlebot3.cpp
++++ b/src/turtlebot3/turtlebot3.cpp
+@@ -85,6 +85,10 @@
+ /*******************************************************************************
+ * Declaration for sensors
+ *******************************************************************************/
++static uint32_t joint1_cw180_magic = 0x345A314A;
++static uint8_t arm_command=0,arm_state=2,arm_progress=0,arm_lease=0,arm_ack=0,arm_result=0;
++static int32_t joint1_cw180_home = 0;
++static uint8_t joint1_cw180_ready = 0;
+ static Turtlebot3Sensor sensors;
+ 
+ /*******************************************************************************
+@@ -418,6 +422,15 @@
+   dxl_slave.addControlItem(ADDR_BATTERY_PERCENT, control_items.bat_percent_x100);
+   // Items for Buzzer
+   dxl_slave.addControlItem(ADDR_SOUND, control_items.buzzer_sound);
++  dxl_slave.addControlItem(400, joint1_cw180_magic);
++  dxl_slave.addControlItem(404, joint1_cw180_home);
++  dxl_slave.addControlItem(408, joint1_cw180_ready);
++  dxl_slave.addControlItem(410, arm_command);
++  dxl_slave.addControlItem(411, arm_state);
++  dxl_slave.addControlItem(412, arm_progress);
++  dxl_slave.addControlItem(413, arm_lease);
++  dxl_slave.addControlItem(414, arm_ack);
++  dxl_slave.addControlItem(415, arm_result);
+   // Items for IMU
+   dxl_slave.addControlItem(ADDR_IMU_RECALIBRATION, control_items.imu_recalibration);
+   dxl_slave.addControlItem(ADDR_ANGULAR_VELOCITY_X, control_items.angular_vel[0]);
+@@ -545,7 +558,8 @@
+   if (p_tb3_model_info->has_manipulator == true) {
+     // Check connection state with joints.
+     if(manipulator_driver.is_connected() == true){
+-      manipulator_driver.set_torque(true);    
++      manipulator_driver.read_present_position(control_items.joint_present_position);
++      manipulator_driver.arm_initialize(millis()); // Never automatically enable/release on boot.    
+       control_items.is_connect_manipulator = true;
+       set_connection_state_with_joints(true);
+       DEBUG_PRINTLN("Joint motors are connected");      
+@@ -765,6 +779,17 @@
+     pre_time = millis();
+ 
+     manipulator_driver.read_present_position(control_items.joint_present_position);
++    joint1_cw180_home = manipulator_driver.joint1_zero_home();
++    joint1_cw180_ready = manipulator_driver.joint1_zero_ready();
++    static uint8_t last_arm_lease=0;
++    if(arm_lease!=last_arm_lease){last_arm_lease=arm_lease;manipulator_driver.arm_lease(millis());}
++    static bool last_ros_connection=false;
++    bool connected=get_connection_state_with_ros2_node();
++    if(last_ros_connection&&!connected)manipulator_driver.arm_command(0x5A,millis());
++    last_ros_connection=connected;
++    if(arm_command){arm_result=manipulator_driver.arm_command(arm_command,millis());arm_ack++;arm_command=0;}
++    manipulator_driver.arm_tick(millis());
++    arm_state=manipulator_driver.arm_state();arm_progress=manipulator_driver.arm_progress();
+     manipulator_driver.read_present_velocity(control_items.joint_present_velocity);
+     manipulator_driver.read_present_current(control_items.joint_present_current);
+ 

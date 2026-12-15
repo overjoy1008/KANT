@@ -1,0 +1,12 @@
+TurtleRider · tb3-52 · poweroff
+로봇 SSH에서 실행한 명령과 결과입니다.
++ hostname
+tb3-52
++ fuser /dev/ttyACM0 (최대 6초 대기)
++ OpenCR 읽기 전용 확인 (1000000 baud; 재시작 없음)
+{"protocol": 878326090, "ready": 1, "state": 2, "torque": 0}
++ sudo -S -p '' /usr/bin/systemd-run --quiet --unit=turtlerider-725994a3258f --on-active=3s --timer-property=AccuracySec=1s /usr/bin/systemctl poweroff
+
+POWER_ACCEPTED poweroff (3초 뒤 실행)
+bash: warning: setlocale: LC_ALL: cannot change locale (en_US.UTF-8)
+

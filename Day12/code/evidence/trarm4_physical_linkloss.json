@@ -1,0 +1,744 @@
+{
+  "passed": true,
+  "test": "laptop UI/lease loss, 3 seconds",
+  "board_restarts": 0,
+  "torque_remained_on": true,
+  "max_joint_shift_rad": 0.0015339807878856915,
+  "samples": [
+    {
+      "seconds": 5.537,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": true,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {}
+    },
+    {
+      "seconds": 5.64,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": true,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 5.749,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": true,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9940195505498954,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.3052621767892426,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 5.834,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": true,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 5.916,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": true,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.022,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": true,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.21,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": true,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9940195505498954,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.3052621767892426,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.246,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9940195505498954,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.314,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.419,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.519,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.623,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9940195505498954,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.310486013958652,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.727,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.3052621767892426,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 6.923,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.018,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.12,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9940195505498954,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.3052621767892426,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.22,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.3052621767892426,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.33,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.414,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9940195505498954,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.3052621767892426,
+        "wheel_left_joint": 4.310486013958652,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.52,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.618,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.72,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.833,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.3052621767892426,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 7.923,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 8.031,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 8.139,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 8.221,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9940195505498954,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 8.321,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 8.422,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9940195505498954,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 8.516,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7347767973972221,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.310486013958652,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    },
+    {
+      "seconds": 8.603,
+      "arm": {
+        "protocol": 878326090,
+        "managed": true,
+        "valid": true,
+        "ready": true,
+        "phase": "holding",
+        "progress": 0,
+        "torque": 1,
+        "lease_alive": false,
+        "error": "연결 끊김 · 자세 유지"
+      },
+      "joints": {
+        "gripper_left_joint": -0.0,
+        "gripper_right_joint": -0.0,
+        "joint1": 0.0015339807878856412,
+        "joint2": -0.9955535313377811,
+        "joint3": 0.7332428166093364,
+        "joint4": 0.30679615757712825,
+        "wheel_left_joint": 4.312019994746537,
+        "wheel_right_joint": 4.1417481272912315
+      }
+    }
+  ]
+}

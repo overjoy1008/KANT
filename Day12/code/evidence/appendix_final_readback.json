@@ -1,0 +1,85 @@
+{
+  "remaining_arm_processes": [],
+  "opencr_millis": 3174907,
+  "voltage": 12.17,
+  "arm_torque": 0,
+  "pi_uptime": 3882.85,
+  "pi_boot_id": "c827c84c-1512-422a-9c23-23ca2ccf2577",
+  "release": {
+    "seconds": 4.195,
+    "before_torque": 1,
+    "torque": 0,
+    "before": [
+      2144,
+      678,
+      3031,
+      2455,
+      2048
+    ],
+    "after": [
+      2144,
+      678,
+      3031,
+      2455,
+      2048
+    ],
+    "max_shift_degrees": 0.0879,
+    "samples": [
+      {
+        "seconds": 0.019,
+        "progress": 0,
+        "state": 0
+      },
+      {
+        "seconds": 0.442,
+        "progress": 10,
+        "state": 1
+      },
+      {
+        "seconds": 0.862,
+        "progress": 21,
+        "state": 1
+      },
+      {
+        "seconds": 1.223,
+        "progress": 30,
+        "state": 1
+      },
+      {
+        "seconds": 1.641,
+        "progress": 40,
+        "state": 1
+      },
+      {
+        "seconds": 2.062,
+        "progress": 51,
+        "state": 1
+      },
+      {
+        "seconds": 2.423,
+        "progress": 60,
+        "state": 1
+      },
+      {
+        "seconds": 2.841,
+        "progress": 70,
+        "state": 1
+      },
+      {
+        "seconds": 3.261,
+        "progress": 81,
+        "state": 1
+      },
+      {
+        "seconds": 3.624,
+        "progress": 90,
+        "state": 1
+      },
+      {
+        "seconds": 4.045,
+        "progress": 100,
+        "state": 2
+      }
+    ]
+  }
+}

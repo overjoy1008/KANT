@@ -1,0 +1,22 @@
+{
+  "commit": "68ec75d8a400949580ecf263e0105ea9743b878e",
+  "files": {
+    "library.properties": "5cbf4624354354418fb3412a77ce637a6a6143552c53a95da35de373aa65ff9d",
+    "src/TurtleBot3_ROS2.h": "62178a5dc5e9e97c60803d499e78fd86fed0e2697dcb9bf6d84060d422be265f",
+    "examples/turtlebot3_manipulation/turtlebot3_manipulation.ino": "2a72b362e6a0a1f9f4dcfae3184ec90cc7ebeb98faa27860e45827c17ec8d075",
+    "examples/turtlebot3_waffle/turtlebot3_waffle.ino": "c3734b12a7123304a0ff9e61f98a3dc9161d22ccf63d96df0c1aa8a268dc5a7c",
+    "examples/turtlebot3_burger/turtlebot3_burger.ino": "0f42a78312ec7abae686cf75393d4c2f89c0a232f89665e455bf344eaf20b8b2",
+    "src/turtlebot3/turtlebot3_motor_driver.cpp": "e4611ed5d4eed93fe6260a8b08c3797d7e2a342b74852be63be25d4d8b3f0956",
+    "src/turtlebot3/turtlebot3_diagnosis.cpp": "d693645f6f46448a956a40b0aa954635b94f204e6e82c070d4a46a999503be48",
+    "src/turtlebot3/turtlebot3_controller.cpp": "39f351f05f92b10249c0dc1a8cdd9bacaebc6ab2579cea65d973f1014c6d9e4e",
+    "src/turtlebot3/turtlebot3_sensor.cpp": "8b0854641044fca60faba1b0c67a08cca08701ea12864d92e1fbf375f1c2655a",
+    "src/turtlebot3/open_manipulator_driver.cpp": "9d7de04084500238bfac5d1583044cfd96bed7305b3ed96c7311c03d0fabed3d",
+    "src/turtlebot3/turtlebot3.cpp": "50ecafe122fa4dbcdf1cc1434cbafceadd7f3fe521db922137f956606c0efee0",
+    "include/turtlebot3/turtlebot3_sensor.h": "d93986f36639f8d86a8133584e333768b656b352dd9094488de486e39b7a184c",
+    "include/turtlebot3/turtlebot3_controller.h": "fdecf44864b03af2ca5a23138735bb0d695902d225a5d596f8ddb83b3d92b045",
+    "include/turtlebot3/turtlebot3_motor_driver.h": "d46892328c6552875d8db991ab71a1d16fd01487ed2f34f736928b53d295b429",
+    "include/turtlebot3/turtlebot3_diagnosis.h": "c9249b4967130e9e29680baaa1a5044f08162370b74b904ed04386cad4b9d132",
+    "include/turtlebot3/turtlebot3.h": "fa85d8ee0708cff37722e248c835879df7ff03b83528653495c8e7bf2182a8ca",
+    "include/turtlebot3/open_manipulator_driver.h": "07a58b75f08c3b220555af8b3a3d68974b837f6147f1db5442b8850bd08dbf4b"
+  }
+}

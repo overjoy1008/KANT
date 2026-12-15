@@ -1,0 +1,53 @@
+{
+  "name": "turtlerider_manipulator",
+  "upstream_commit": "68ec75d8a400949580ecf263e0105ea9743b878e",
+  "model": "turtlebot3_manipulation",
+  "zero": "camera-facing, originally clockwise 180 degrees",
+  "range_degrees": [
+    -180,
+    180
+  ],
+  "joint1_operating_mode": 4,
+  "joint1_homing_offset": 0,
+  "sha256": "108f64767da7bfd0bceec0dcf04513d7da623ff139b8a44131230a4e6722db5c",
+  "bytes": 144532,
+  "protocol_magic": 878326090,
+  "status_registers": {
+    "magic": 400,
+    "raw_home_tick": 404,
+    "ready": 408
+  },
+  "boot_note": "Start away from rear ±180 endpoint; ordinary stop holds the current pose. Use support for power-off/reset. No radio changes.",
+  "version": "TRARM4",
+  "normal_stop": "hold position and keep torque",
+  "supported_release_ms": 4000,
+  "release_registers": {
+    "command": 410,
+    "state": 411,
+    "progress": 412
+  },
+  "hard_power_loss": "requires physical support",
+  "dependency_control_item_capacity": 128,
+  "protocol_control_items": 112,
+  "incomplete_motor_replies": "reject without replacing held positions",
+  "board_reset_policy": "physical support required; no automatic reset on communication errors",
+  "torque_ramp_ms": 4000,
+  "lease_timeout_ms": 1200,
+  "default_boot": "preserve measured pose; no automatic torque enable",
+  "commands": {
+    "enable": 166,
+    "release": 165,
+    "hold": 90
+  },
+  "registers": {
+    "command": 410,
+    "state": 411,
+    "progress": 412,
+    "lease": 413,
+    "ack": 414,
+    "result": 415
+  },
+  "board_restart_requires_explicit_permission": true,
+  "torque_header_sha256": "1162ca094542309277b03fb9570a06175b5fcb1047c8e70df752541a85b8afa2",
+  "max_scheduler_ramp_step_ms": 100
+}
