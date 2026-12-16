@@ -1,0 +1,16 @@
+{
+  "ros_domain_id": 52,
+  "topic": "/scan",
+  "frame_id": "base_scan",
+  "stamp": {
+    "sec": 1797390960,
+    "nanosec": 756036278
+  },
+  "beam_count": 400,
+  "valid_count": 309,
+  "range_min": 0.10000000149011612,
+  "range_max": 100.0,
+  "nearest_m": 0.2930000126361847,
+  "objects_within_2m": true,
+  "hit_count": 169
+}

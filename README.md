@@ -27,3 +27,4 @@
 - [2026-12-11 · 10차 수업 — TurtleBot3 Waffle Pi 조립부터 ROS 2 실물 조종까지](Day10/day10_til-2026-12-11.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day10/til.html)
 - [2026-12-14 · 11차 수업 — TurtleBot3 왕복 자율주행에서 TurtleRider와 로봇팔 세팅까지](Day11/day11_til-2026-12-14.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day11/til.html)
 - [2026-12-15 · 12차 수업 — 로봇팔 영점 보정과 연결이 끊겨도 버티는 TurtleRider](Day12/day12_til-2026-12-15.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day12/til.html)
+- [2026-12-16 · 13차 수업 — 벡터로 로봇의 거리와 방향 판단하기](Day13/day13_til-2026-12-16.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day13/til.html)

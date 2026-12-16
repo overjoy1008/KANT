@@ -16,3 +16,4 @@ title: 수업 기록
 - [Day10 · TurtleBot3 Waffle Pi 조립부터 ROS 2 실물 조종까지](Day10/til.html)
 - [Day11 · TurtleBot3 왕복 자율주행에서 TurtleRider와 로봇팔 세팅까지](Day11/til.html)
 - [Day12 · 로봇팔 영점 보정과 연결이 끊겨도 버티는 TurtleRider](Day12/til.html)
+- [Day13 · 벡터로 로봇의 거리와 방향 판단하기](Day13/til.html)

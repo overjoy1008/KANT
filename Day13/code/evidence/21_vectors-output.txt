@@ -1,0 +1,26 @@
+내적: 4, 각도: 53.40°
+
+a의 단위벡터: [0.33333333 0.66666667 0.66666667]
+
+0 벡터의 크기: 0.0
+0 벡터를 크기로 나눈 결과: [nan nan nan]
+각 성분이 nan인가요? [ True  True  True]
+
+/tmp/ipykernel_3315237/1092719247.py:4: RuntimeWarning: invalid value encountered in divide
+  return v / np.linalg.norm(v)
+
+최종 unit의 0 벡터 처리: 0 벡터는 방향이 없어 단위벡터를 만들 수 없습니다.
+
+a를 b 방향으로 투영: [1.6 0.  0.8]
+
+[ 2.  3. -4.]
+
+xy 평면의 법선: [0. 0. 1.]
+
+동쪽 → 북동쪽: (45.00000000000001, 'left')
+북쪽 → 동쪽: (90.0, 'right')
+
+Writing ../src/vectors.py
+
+노트북 확인 셀과 내보낸 다섯 함수의 확인을 모두 통과했습니다.
+저장한 모듈: /home/w-323/l1_math/src/vectors.py
