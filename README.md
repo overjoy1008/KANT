@@ -4,7 +4,7 @@
 
 [터틀봇 SSH 접속](Day10/ROBOT_SSH.md) · [바퀴 키보드 시험](Day10/ROBOT_CONTROL.md) · [카메라 보기](Day10/ROBOT_CAMERA.md) · [LiDAR 보기](Day10/ROBOT_LIDAR.md) · [지도 작성·저장](Day10/ROBOT_MAPPING.md) · [지도→자율주행](Day10/ROBOT_NAVIGATION.md)
 
-[TurtleRider 실행 방법](TurtleRider/README.md)
+[TurtleRider 실행 방법](https://github.com/overjoy1008/TurtleRider)
 
 ## 기록하는 방법
 
@@ -28,4 +28,4 @@
 - [2026-12-14 · 11차 수업 — TurtleBot3 왕복 자율주행에서 TurtleRider와 로봇팔 세팅까지](Day11/day11_til-2026-12-14.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day11/til.html)
 - [2026-12-15 · 12차 수업 — 로봇팔 영점 보정과 연결이 끊겨도 버티는 TurtleRider](Day12/day12_til-2026-12-15.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day12/til.html)
 - [2026-12-16 · 13차 수업 — 벡터로 로봇의 거리와 방향 판단하기](Day13/day13_til-2026-12-16.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day13/til.html)
-- [2026-12-18 · 15차 수업 — 거북이 앞 한 칸을 지도에 그리는 4×4 변환](Day15/day15_til-2026-12-18.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day15/til.html)
+- [2026-12-18 · 15차 수업 — TurtleRider, 터틀봇에 레이싱 게임 계기판을 달았다](Day15/day15_til-2026-12-18.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day15/til.html)
