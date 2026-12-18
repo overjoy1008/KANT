@@ -1,0 +1,27 @@
+{
+  "captured_at": "2026-12-18T12:15:36+09:00",
+  "source": "turtlesim /turtle1/pose, /sensor/pose",
+  "image": "../assets/p34-my-route.png",
+  "poses": {
+    "turtle1": {
+      "x": 5.9493021965026855,
+      "y": 6.159371852874756,
+      "theta": 2.6559998989105225,
+      "linear_velocity": 0.0,
+      "angular_velocity": 0.0
+    },
+    "sensor": {
+      "x": 5.064903736114502,
+      "y": 6.626104354858398,
+      "theta": 2.6559998989105225,
+      "linear_velocity": 0.0,
+      "angular_velocity": 0.0
+    }
+  },
+  "heading_degrees": 152.17758459474624,
+  "distance": 0.999999932572448,
+  "offset_robot_frame": [
+    0.9999999325724356,
+    1.5748145087979282e-07
+  ]
+}

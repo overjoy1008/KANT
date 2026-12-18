@@ -1,0 +1,18 @@
+--- a/setup.py
++++ b/setup.py
+@@ -27,4 +27,6 @@
+             'hello_node = l1_basics.hello_node:main',
+             'circle = l1_basics.circle:main',
++            'param_circle = l1_basics.param_circle:main',
++            'param_circle_tb3 = l1_basics.param_circle_tb3:main',
+             'pose_logger = l1_basics.pose_logger:main',
+         ],
+--- a/package.xml
++++ b/package.xml
+@@ -11,4 +11,6 @@
+   <depend>geometry_msgs</depend>
+   <depend>turtlesim</depend>
++  <depend>rcl_interfaces</depend>
++  <depend>std_srvs</depend>
+
+   <test_depend>ament_copyright</test_depend>

@@ -1,0 +1,17 @@
+{
+  "ros": "Jazzy",
+  "simulator": "turtlesim",
+  "topic": "/turtle1/cmd_vel",
+  "command_hz": 10,
+  "speed": 0.5,
+  "messages": 36,
+  "measured_hz": 9.996,
+  "reliability": "RELIABLE",
+  "lifespan": "Infinite",
+  "deadline": "Infinite",
+  "last_cmd_to_first_zero_pose_s": 1.0199,
+  "x_at_last_command": 7.29644,
+  "x_at_rest": 7.80044,
+  "travel_after_last_cmd": 0.504,
+  "x_0_3s_later": 7.80044
+}

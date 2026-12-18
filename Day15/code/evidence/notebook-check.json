@@ -1,0 +1,26 @@
+{
+  "22_rotation3d": {
+    "kernel": "l1",
+    "fresh_kernel": true,
+    "executed_cells": 15,
+    "errors": 0,
+    "images": [
+      "p11-rotation.png",
+      "p16-rotation.png"
+    ],
+    "sha256": "94e9915b0bd053f781bc0d4c33abbb6b48700a50270eb0700e2d2127ae2ffa08"
+  },
+  "19_w_time": {
+    "kernel": "l1",
+    "fresh_kernel": true,
+    "executed_cells": 17,
+    "errors": 0,
+    "images": [
+      "p19-w-comparison.png",
+      "p19-pose-delay.png",
+      "p19-stop-path.png",
+      "p19-distance-error.png"
+    ],
+    "sha256": "9980d58ef058845973cede8bd1eb664e1dca734fdd55f9a770fa4b2ca87ccc98"
+  }
+}

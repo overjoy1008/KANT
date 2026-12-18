@@ -1,0 +1,37 @@
+$ ros2 run turtlesim turtlesim_node
+$ ros2 run l1_basics param_circle
+turtlesim 초기 선속도·각속도 (1.0, 1.0)
+$ ros2 param set /param_circle speed 2.0
+Set parameter successful
+turtlesim 변경 후 선속도·각속도 (2.0, 1.0)
+$ ros2 service call /pause std_srvs/srv/SetBool '{data: true}'
+waiting for service to become available...
+requester: making request: std_srvs.srv.SetBool_Request(data=True)
+
+response:
+std_srvs.srv.SetBool_Response(success=True, message='멈춤')
+정지 후 연속 10개 자세 동일, 속도 (0.0, 0.0)
+$ ros2 service call /pause std_srvs/srv/SetBool '{data: false}'
+waiting for service to become available...
+requester: making request: std_srvs.srv.SetBool_Request(data=False)
+
+response:
+std_srvs.srv.SetBool_Response(success=True, message='다시 출발')
+재개 후 선속도·각속도 (2.0, 1.0)
+$ ros2 service call /pause std_srvs/srv/SetBool '{data: true}'
+waiting for service to become available...
+requester: making request: std_srvs.srv.SetBool_Request(data=True)
+
+response:
+std_srvs.srv.SetBool_Response(success=True, message='멈춤')
+$ ros2 run l1_basics param_circle_tb3 --ros-args -r /turtle1/cmd_vel:=/day15/stamped_test -p speed:=0.05 -p turn:=0.3
+로컬 시험 토픽 /day15/stamped_test · TwistStamped의 시각과 속도 확인
+$ ros2 param set /param_circle speed 2.0
+Setting parameter failed: speed 허용 범위 ±0.1
+$ ros2 service call /pause std_srvs/srv/SetBool '{data: true}'
+waiting for service to become available...
+requester: making request: std_srvs.srv.SetBool_Request(data=True)
+
+response:
+std_srvs.srv.SetBool_Response(success=True, message='멈춤')
+상한 초과 거부 및 정지 확인 · 실물 로봇 연결 없음
