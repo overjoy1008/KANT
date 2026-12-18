@@ -17,4 +17,4 @@ title: 수업 기록
 - [Day11 · TurtleBot3 왕복 자율주행에서 TurtleRider와 로봇팔 세팅까지](Day11/til.html)
 - [Day12 · 로봇팔 영점 보정과 연결이 끊겨도 버티는 TurtleRider](Day12/til.html)
 - [Day13 · 벡터로 로봇의 거리와 방향 판단하기](Day13/til.html)
-- [Day15 · TurtleRider, 터틀봇에 레이싱 게임 계기판을 달았다](Day15/til.html)
+- [Day15 · TurtleRider, 터틀봇을 위한 레이싱 HUD](Day15/til.html)
