@@ -29,3 +29,4 @@
 - [2026-12-15 · 12차 수업 — 로봇팔 영점 보정과 연결이 끊겨도 버티는 TurtleRider](Day12/day12_til-2026-12-15.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day12/til.html)
 - [2026-12-16 · 13차 수업 — 벡터로 로봇의 거리와 방향 판단하기](Day13/day13_til-2026-12-16.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day13/til.html)
 - [2026-12-18 · 15차 수업 — TurtleRider, 터틀봇을 위한 레이싱 HUD](Day15/day15_til-2026-12-18.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day15/til.html)
+- [2026-12-23 · 18차 수업 — 바퀴를 띄웠는데 odom은 왜 움직였을까? 터틀봇과 TF2](Day18/day18_til-2026-12-23.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day18/til.html)
