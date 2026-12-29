@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="352" viewBox="0 0 680 352" role="img" aria-labelledby="title desc">
+  <title id="title">같은 세 줄의 XOR 연산을 두 가지 입력에 적용한 결과</title>
+  <desc id="desc">왼쪽에서 a와 b는 서로 다른 정수 x와 y를 참조해 5와 7이 7과 5로 바뀐다. 오른쪽에서 a와 b는 x 하나를 참조해 첫 줄부터 5가 0으로 바뀐다.</desc>
+  <defs>
+    <style>
+      text{font-family:"Noto Sans CJK KR",sans-serif;fill:#293c36;font-size:19px}
+      .mono{font-family:"Noto Sans Mono",monospace;font-size:19px}
+      .head{font-weight:700;font-size:20px}
+      .small{font-size:16px;fill:#53665d}
+      .muted{fill:#64746a}
+      .num{font-family:"Noto Sans Mono",monospace;font-size:22px;font-weight:700}
+      .rust{fill:#984322}
+      .green{fill:#225944}
+    </style>
+    <marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3 0 6" fill="none" stroke="#607269" stroke-width="1.2"/>
+    </marker>
+  </defs>
+  <rect width="680" height="352" rx="10" fill="#f7f8f5"/>
+  <path d="M388 16V336" stroke="#daddd6"/>
+  <g text-anchor="middle">
+    <text x="257" y="35" class="head">서로 다른 두 변수</text>
+    <text x="533" y="35" class="head">같은 변수 하나</text>
+    <text x="257" y="63" class="mono green">swap(x, y)</text>
+    <text x="533" y="63" class="mono rust">swap(x, x)</text>
+    <g class="mono">
+      <text x="201" y="99">a</text><text x="314" y="99">b</text>
+      <text x="480" y="99">a</text><text x="586" y="99">b</text>
+    </g>
+    <g fill="none" stroke="#607269" stroke-width="1.5" marker-end="url(#tip)">
+      <path d="M201 105V125"/><path d="M314 105V125"/>
+      <path d="M480 105L517 125"/><path d="M586 105L549 125"/>
+    </g>
+    <rect x="156" y="131" width="90" height="36" rx="6" fill="#deece3"/>
+    <rect x="269" y="131" width="90" height="36" rx="6" fill="#deece3"/>
+    <rect x="488" y="131" width="90" height="36" rx="6" fill="#f8e5d7"/>
+    <text x="201" y="156" class="mono">x = 5</text><text x="314" y="156" class="mono">y = 7</text>
+    <text x="533" y="156" class="mono">x = 5</text>
+    <path d="M17 183H663M17 234H663M17 285H663" stroke="#daddd6"/>
+    <text x="70" y="155" class="small">시작 값</text>
+    <text x="70" y="216" class="mono">a ^= b</text>
+    <text x="70" y="267" class="mono">b ^= a</text>
+    <text x="70" y="318" class="mono">a ^= b</text>
+    <text x="201" y="216" class="num green">2</text><text x="314" y="216" class="num muted">7</text>
+    <text x="201" y="267" class="num muted">2</text><text x="314" y="267" class="num green">5</text>
+    <rect x="156" y="295" width="90" height="36" rx="6" fill="#deece3"/>
+    <rect x="269" y="295" width="90" height="36" rx="6" fill="#deece3"/>
+    <text x="201" y="320" class="num green">7</text><text x="314" y="320" class="num green">5</text>
+    <text x="533" y="216" class="mono rust">5 ^ 5 = 0</text>
+    <text x="533" y="267" class="mono muted">0 ^ 0 = 0</text>
+    <rect x="488" y="295" width="90" height="36" rx="6" fill="#f8e5d7"/>
+    <text x="533" y="320" class="num rust">0</text>
+  </g>
+</svg>

@@ -19,3 +19,4 @@ title: 수업 기록
 - [Day13 · 벡터로 로봇의 거리와 방향 판단하기](Day13/til.html)
 - [Day15 · TurtleRider, 터틀봇을 위한 레이싱 HUD](Day15/til.html)
 - [Day18 · 바퀴를 띄웠는데 odom은 왜 움직였을까? 터틀봇과 TF2](Day18/til.html)
+- [Day22 · C++에서 같은 변수를 두 번 넘겼더니 5가 0이 됐다](Day22/til.html)
