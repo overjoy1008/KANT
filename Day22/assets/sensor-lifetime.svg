@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="370" viewBox="0 0 680 370" role="img" aria-labelledby="title desc">
+  <title id="title">임시 Sensor에서 이름을 가져온 뒤 남는 것</title>
+  <desc id="desc">두 문장 모두 세미콜론에서 임시 센서와 그 멤버인 이름이 소멸한다. 이름을 빌린 참조로 더 읽을 수 없지만 미리 복사한 문자열은 다음 문장에도 유효하다.</desc>
+  <style>
+    text {font: 18px "Noto Sans CJK KR",sans-serif;fill:#23392f}
+    .mono {font: 19px "Noto Sans Mono",monospace}
+    .label {font-weight:700}
+    .muted {fill:#536359}
+    .warn {fill:#974021;font-weight:700}
+    .ok {fill:#205c42;font-weight:700}
+  </style>
+  <rect width="680" height="370" rx="10" fill="#f8f8f4"/>
+  <g text-anchor="middle">
+    <text x="145" y="36" class="muted">이름을 가져오는 중</text>
+    <text x="389" y="36" class="label">문장 끝 (;)</text>
+    <text x="553" y="36" class="muted">다음 문장</text>
+  </g>
+  <path d="M24 53H656" stroke="#c7cec5"/>
+  <path d="M389 54V351" stroke="#989f94" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <rect x="24" y="73" width="365" height="54" rx="5" fill="#dfe4df"/>
+  <text x="43" y="107" class="mono">Sensor("rear")</text>
+  <text x="246" y="107" class="mono">name_</text>
+  <path d="M378 100H400" stroke="#435247" stroke-width="2"/>
+  <circle cx="389" cy="100" r="5" fill="#435247"/>
+  <text x="417" y="107" class="label">센서와 멤버 소멸</text>
+  <text x="24" y="168" class="mono">const std::string&amp; tag</text>
+  <rect x="24" y="183" width="365" height="52" rx="5" fill="#efdccf"/>
+  <text x="43" y="216">센서의 <tspan class="mono">name_</tspan>을 참조</text>
+  <path d="M380 200L398 218M398 200L380 218" stroke="#974021" stroke-width="3"/>
+  <text x="417" y="216" class="warn">참조 대상이 사라짐</text>
+  <text x="24" y="275" class="mono">std::string saved</text>
+  <rect x="24" y="290" width="632" height="52" rx="5" fill="#d6e9df"/>
+  <text x="43" y="323">문자열을 따로 복사</text>
+  <path d="M347 316H395M385 308L395 316L385 324" fill="none" stroke="#205c42" stroke-width="2.5"/>
+  <text x="417" y="323" class="ok">복사한 이름은 유효</text>
+</svg>

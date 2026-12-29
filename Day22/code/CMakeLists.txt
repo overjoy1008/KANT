@@ -20,7 +20,13 @@ add_executable(read_word review/input.c)
 # 12월 28일 수업에서 사용한 Sensor 예제
 add_executable(sensor_review review/sensor/main.cpp review/sensor/Sensor.cpp)
 
+# 같은 Sensor 구현에 전달 방식을 바꿔 보고, 거리 센서의 다형성을 실험한다.
+add_executable(sensor_passing review/sensor/passing.cpp review/sensor/Sensor.cpp)
+add_executable(distance_demo review/distance.cpp)
+
 enable_testing()
+add_test(NAME sensor_passing COMMAND sensor_passing)
+add_test(NAME distance_dispatch COMMAND distance_demo)
 add_test(NAME swap_aliasing COMMAND swap_check)
 add_test(NAME module_add COMMAND add_demo)
 set_tests_properties(module_add PROPERTIES PASS_REGULAR_EXPRESSION "3 [+] 4 = 7")
