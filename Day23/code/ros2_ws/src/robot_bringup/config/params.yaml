@@ -1,0 +1,9 @@
+# 68쪽의 노드별 설정 예시
+/**:
+  ros__parameters:
+    publish_rate: 10.0
+    warn_distance: 3.0
+
+/state_node:
+  ros__parameters:
+    publish_rate: 20.0

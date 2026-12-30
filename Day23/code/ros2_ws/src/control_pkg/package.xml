@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>control_pkg</name>
+  <version>0.0.0</version>
+  <description>Reports a simulated speed based on the detection result.</description>
+  <maintainer email="student@example.com">DAY23 practice</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>my_interfaces</depend>
+  <depend>std_msgs</depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

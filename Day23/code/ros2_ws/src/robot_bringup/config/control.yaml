@@ -1,0 +1,4 @@
+/control_node:
+  ros__parameters:
+    publish_rate: 20.0
+    max_speed: 1.5

@@ -20,3 +20,4 @@ title: 수업 기록
 - [Day15 · TurtleRider, 터틀봇을 위한 레이싱 HUD](Day15/til.html)
 - [Day18 · 바퀴를 띄웠는데 odom은 왜 움직였을까? 터틀봇과 TF2](Day18/til.html)
 - [Day22 · C++ 센서 설계로 익히는 포인터와 참조, 객체 수명과 객체지향](Day22/til.html)
+- [Day23 · C++ 센서의 객체 수명과 ROS 2 패키지 빌드·실행](Day23/til.html)

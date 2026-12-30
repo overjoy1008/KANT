@@ -31,3 +31,4 @@
 - [2026-12-18 · 15차 수업 — TurtleRider, 터틀봇을 위한 레이싱 HUD](Day15/day15_til-2026-12-18.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day15/til.html)
 - [2026-12-23 · 18차 수업 — 바퀴를 띄웠는데 odom은 왜 움직였을까? 터틀봇과 TF2](Day18/day18_til-2026-12-23.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day18/til.html)
 - [2026-12-29 · 22차 수업 — C++ 센서 설계로 익히는 포인터와 참조, 객체 수명과 객체지향](Day22/day22_til-2026-12-29.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day22/til.html)
+- [2026-12-30 · 23차 수업 — C++ 센서의 객체 수명과 ROS 2 패키지 빌드·실행](Day23/day23_til-2026-12-30.md) · [블로그에서 읽기](https://overjoy1008.github.io/KANT/Day23/til.html)
